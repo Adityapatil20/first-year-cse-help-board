@@ -78,3 +78,5 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 - Still pure HTML/CSS with zero JavaScript
 
 - CSS-only animations: hero entrance, floating Nova stars/orbs, staggered cards, animated SVG diagrams, hover lift/shine, nav underline sweeps; prefers-reduced-motion respected; zero JavaScript.
+
+- Opens with a dark glowing cover page explaining Via Nova (Latin for “new way”: Via = way/path, Nova = new star), with Enter Via Nova and Biology Pathway actions plus glass feature cards; pure CSS animations, zero JavaScript.
