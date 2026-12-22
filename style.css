@@ -82,6 +82,7 @@ textarea:focus-visible,summary:focus-visible,label:focus-visible{outline:2.5px s
   padding:8px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
   transition:background .15s ease,color .15s ease}
 .nav-links a:hover{color:var(--ink);background:var(--bg-alt)}
+body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
 body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
 body:has(#routine:target) .nav-links a[href="#routine"],
 body:has(#student-life:target) .nav-links a[href="#student-life"],
@@ -362,20 +363,6 @@ table{width:100%;border-collapse:collapse}
 .viva-strip{margin-top:28px;border-top:1px solid rgba(255,255,255,.16);padding-top:20px;font-size:.96rem}
 .viva-strip b{color:#fff}
 
-/* ===== Senior stories ===== */
-.letters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.letter{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);
-  padding:34px 32px 28px;position:relative;display:flex;flex-direction:column;height:100%}
-.letter::before{content:"C";position:absolute;top:14px;right:24px;
-  font-size:3.2rem;color:var(--accent);opacity:.28;line-height:1;font-family:Georgia,serif}
-.letter p{font-size:1.02rem;line-height:1.74;position:relative;color:var(--body)}
-.letter footer{margin-top:auto;padding-top:24px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.letter .who{width:38px;height:38px;border-radius:50%;background:var(--navy-soft);color:var(--navy-ink);
-  display:grid;place-items:center;font-weight:700;font-size:.78rem;flex:none}
-.letter:nth-child(2) .who{background:var(--accent-soft);color:var(--accent-ink)}
-.who-name{color:var(--ink);font-weight:650;font-size:.94rem;line-height:1.35;display:block}
-.who-sub{color:var(--muted);font-size:.85rem;line-height:1.35;display:block}
-
 /* ===== FAQ ===== */
 .faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
 .faq-aside{background:var(--panel-dark);color:#C9CDD6;border-radius:28px;padding:36px;box-shadow:var(--shadow)}
@@ -489,6 +476,40 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   font-size:.88rem;color:#8A919D;display:grid;gap:10px;line-height:1.7}
 .footer-base a{color:#C9CDD6}
 
+
+/* ===== Biology Background Pathway ===== */
+.bio-banner{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--panel-dark);
+  color:#C9CDD6;border-radius:var(--radius);padding:26px 30px;margin-bottom:18px;text-decoration:none}
+.bio-banner b{color:#fff;font-size:1.18rem;display:block;line-height:1.4}
+.bio-banner span{font-size:.95rem}
+.bio-banner .bio-go{margin-left:auto;background:#fff;color:#111318;font-weight:700;
+  border-radius:999px;padding:11px 22px;font-size:.93rem;white-space:nowrap}
+.bio-grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.bio-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.bio-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:30px;height:100%}
+.section-white .bio-card{background:var(--bg)}
+.bio-card h3{font-size:1.24rem;font-weight:650;margin-bottom:12px}
+.bio-card p,.bio-card li{font-size:.96rem}
+.bio-card ul{margin:0;padding-left:19px}.bio-card li{margin-bottom:9px}
+.bio-card li::marker{color:var(--accent)}.bio-card li b,.bio-card p b{color:var(--ink)}
+.myth{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--rose-ink)}
+.fact{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);
+  display:block;margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+.bio-subhead{font-size:1.55rem;font-weight:650;letter-spacing:-.025em;margin:44px 0 8px}
+.bio-sub{color:var(--muted);font-size:.98rem;margin-bottom:22px;max-width:68ch}
+.diag{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+.diag li{padding:13px 0 13px 34px;position:relative;border-top:1px solid var(--border);font-size:.96rem}
+.diag li::before{content:"";position:absolute;left:2px;top:17px;width:17px;height:17px;border-radius:50%;
+  border:1.5px solid var(--accent)}
+.diag b{color:var(--ink)}
+.bio-table td{width:auto}.bio-table th[scope=row]{width:16%}
+.plan-day{color:var(--accent-ink);font-weight:700;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase}
+.bio-card .rotation b{width:auto;min-width:96px}
+.bio-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.bio-links a{display:inline-flex;align-items:center;min-height:44px;padding:9px 20px;border-radius:999px;
+  border:1px solid var(--border-strong);color:var(--ink);font-weight:650;font-size:.93rem;text-decoration:none;background:var(--surface)}
+.bio-links a:hover{border-color:var(--accent);color:var(--accent-ink)}
+
 /* ===== Responsive ===== */
 @media (min-width:921px){
   .faq-aside{position:sticky;top:calc(var(--header-h) + 28px)}
@@ -497,13 +518,14 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
 @media (max-width:1020px){
   .quick-grid{grid-template-columns:repeat(2,1fr)}
   .free-grid,.resource-grid{grid-template-columns:repeat(2,1fr)}
-  .letters{grid-template-columns:1fr}
+  .bio-grid3{grid-template-columns:1fr}
 }
 @media (max-width:920px){
   .hero-grid{gap:44px;padding:64px 28px 56px}
   .module-grid{grid-template-columns:1fr 1fr}
   .card-grid{grid-template-columns:1fr}
-  .split,.faq-grid,.support-grid,.routine-grid,.playbook-grid,.example-grid{grid-template-columns:1fr;gap:40px}
+  .split,.faq-grid,.support-grid,.routine-grid,.playbook-grid,.example-grid,.bio-grid2{grid-template-columns:1fr;gap:40px}
+  .diag{grid-template-columns:1fr}
   .lab-cols{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
   .section{padding:76px 0}
@@ -539,8 +561,8 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .section{padding:64px 0}
   .section-head{margin-bottom:36px}
   .quick-grid,.module-grid,.free-grid,.resource-grid{grid-template-columns:1fr}
-  .module,.help-card,.side-card,.playbook,.free-card,.resource,.example{padding:26px}
-  .letter{padding:28px 24px 24px}
+  .module,.help-card,.side-card,.playbook,.free-card,.resource,.example,.bio-card{padding:26px}
+  .bio-banner{padding:24px}.bio-banner .bio-go{margin-left:0}
   .lab-card{padding:30px 24px;border-radius:24px}
   .faq-aside{padding:28px 24px;border-radius:24px}
   .form-card{padding:28px 22px;border-radius:24px}
@@ -574,6 +596,6 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .section{padding:28px 0}
   .panel{display:block !important;margin-bottom:24px}
   details.faq .faq-body{display:block}
-  .letter,.module,.help-card,.free-card,.resource,.checklist-card{box-shadow:none;break-inside:avoid}
+  .module,.help-card,.free-card,.resource,.checklist-card{box-shadow:none;break-inside:avoid}
   a{text-decoration:none;color:inherit}
 }
