@@ -84,3 +84,5 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 - The whole website uses a dark glowing student-platform design: near-black navy background, pink/purple/blue/teal aurora glow, starfield, glass cards/header/contents, gradient headlines/buttons, dark tables/tabs/FAQ/support form; content preserved, pure CSS animations, zero JavaScript.
 
 - Typography is upright and proper throughout: no italic/oblique/slanted text, clean sans headings/body/buttons/cards/FAQ/form/code text with normal letter-spacing.
+
+- Mobile text wrapping is protected so headings/labels such as Attendance never break letter-by-letter vertically; comparison tables stack into full-width readable rows on small screens.
