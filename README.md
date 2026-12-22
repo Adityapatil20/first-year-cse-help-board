@@ -16,19 +16,18 @@ PUC rewards memorising a blueprint for one board exam. Engineering rewards self-
 
 ## What is inside
 
-The website follows a systematic 01–11 structure:
+The website follows a systematic 01–10 structure:
 
 1. **Quick Answers** — identify the problem and follow the specified action, with worked attendance and CIE examples
 2. **Reality Check** — PUC versus engineering: study style, evaluation, and attendance
-3. **Biology Background Pathway** — facts, myth-vs-fact, diagnostic checklist, subject-wise solutions and a 30–60–90 day catch-up plan for biology/PCB-background students
+3. **Biology Background Pathway** — facts, myth-vs-fact, diagnostic questions, subject-wise solutions and a 30–60–90 day catch-up plan for biology/PCB-background students
 4. **Bridge Modules** — a four-week plan to close the gap left by PUC: mathematics, programming and logic, engineering physics and basic electronics, communication and technical drafting
 4. **Study Routine** — a realistic weekly routine and subject rotation
 5. **Student Life** — common problems by category (academic difficulty; family, hostel and finance; time, stress and wellbeing) using pure-CSS radio tabs
-6. **First 30 Days** — a settling-in checklist with tickable checkboxes and a CSS-only progress counter
 7. **Examination Preparation** — CIE, SEE, laboratory records, and viva voce
-9. **FAQ** — native `<details>` / `<summary>` accordions, including attendance shortage, low CIE, backlog, language difficulty, and scholarship questions
-10. **Resources** — verified help beyond the page, including clickable SSP, SWAYAM, NPTEL, Khan Academy, and freeCodeCamp links
-11. **Support** — draft a support email, correctly addressed to a faculty mentor, counselling centre, or scholarship desk
+8. **FAQ** — native `<details>` / `<summary>` accordions, including attendance shortage, low CIE, backlog, language difficulty, and scholarship questions
+9. **Resources** — verified help beyond the page, including clickable SSP, SWAYAM, NPTEL, Khan Academy, and freeCodeCamp links
+10. **Support** — draft a support email, correctly addressed to a faculty mentor, counselling centre, or scholarship desk
 
 Helplines shown on the site: Tele-MANAS **14416**, UGC anti-ragging **1800-180-5522**, Emergency **112**.
 
@@ -46,7 +45,6 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 ```
 .
 ├── index.html   # All content and structure (semantic HTML5)
-├── style.css    # All styling: layout, tabs, checklist, FAQ, responsive rules
 └── README.md    # This file
 ```
 
@@ -62,11 +60,9 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 ## Limitations (stated honestly)
 
 - No backend and no JavaScript: the support section drafts an email in the student's own email app. It stores nothing, sends nothing by itself, and is **not anonymous** — the student adds the correct official recipient before sending.
-- Checklist ticks reset on reload; the page says so rather than pretending to save progress.
 - Helpline numbers, scholarship dates, and academic rules should be re-checked each academic year.
 
 ## Future ideas
 
-- Persist checklist progress with a small amount of JavaScript / localStorage
 - A real mentorship request backend with privacy safeguards
 - Branch-wise bridge modules and Kannada-language support

@@ -306,40 +306,6 @@ table{width:100%;border-collapse:collapse}
   text-transform:uppercase;margin-bottom:6px;color:var(--navy-ink)}
 .tel-inline{font-weight:700;font-size:1.03rem}
 
-/* ===== Checklist ===== */
-.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
-.checklist-card{background:var(--surface);border:1px solid var(--border);
-  border-radius:28px;box-shadow:var(--shadow);padding:14px 34px 30px;counter-reset:done}
-.check-group{padding-top:24px}
-.check-group h3{font-size:.82rem;font-weight:700;letter-spacing:.07em;
-  text-transform:uppercase;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--border);margin-bottom:6px}
-.check-item{display:flex;gap:14px;align-items:flex-start;cursor:pointer;padding:13px 10px;
-  border-bottom:1px solid var(--border);min-height:48px;border-radius:12px}
-.check-item:last-child{border-bottom:0}
-.check-item:hover{background:var(--bg)}
-.check-item input{appearance:none;-webkit-appearance:none;flex:none;width:23px;height:23px;margin:2px 0 0;
-  border:1.5px solid var(--border-strong);border-radius:50%;background:var(--surface);cursor:pointer;position:relative}
-.check-item input:checked{background:var(--accent);border-color:var(--accent);counter-increment:done}
-.check-item input:checked::after{content:"";position:absolute;left:7px;top:3.5px;width:6px;height:11px;
-  border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
-.check-text{font-size:.99rem} .check-text b{color:var(--ink);font-weight:620}
-.check-text span{display:block;color:var(--muted);font-size:.89rem;line-height:1.58}
-.check-item input:checked~.check-text{color:var(--muted)}
-.check-item input:checked~.check-text b{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--accent);text-decoration-thickness:2px}
-.check-progress{margin-top:22px;border-top:1px solid var(--border);padding-top:20px;
-  display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.check-progress .count{background:var(--accent-soft);color:var(--accent-ink);font-weight:700;
-  border-radius:999px;padding:7px 16px;font-size:.92rem}
-.check-progress .count::after{content:counter(done) " / 12 completed"}
-.check-progress p{color:var(--muted);font-size:.89rem;flex:1;min-width:210px}
-.step-flow{display:grid;gap:0;margin-top:8px}
-.step-flow div{display:flex;gap:17px;padding:19px 0;border-top:1px solid var(--border)}
-.step-flow div:first-child{border-top:0;padding-top:4px}
-.step-flow .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);
-  display:grid;place-items:center;font-weight:700;font-size:.9rem}
-.step-flow b{color:var(--ink);display:block;line-height:1.45;font-weight:620}
-.step-flow span{font-size:.95rem;color:var(--muted);display:block;line-height:1.65}
-
 /* ===== Examination preparation ===== */
 .playbook-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
 .playbook{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
@@ -497,11 +463,13 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   display:block;margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
 .bio-subhead{font-size:1.55rem;font-weight:650;letter-spacing:-.025em;margin:44px 0 8px}
 .bio-sub{color:var(--muted);font-size:.98rem;margin-bottom:22px;max-width:68ch}
-.diag{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
-.diag li{padding:13px 0 13px 34px;position:relative;border-top:1px solid var(--border);font-size:.96rem}
-.diag li::before{content:"";position:absolute;left:2px;top:17px;width:17px;height:17px;border-radius:50%;
-  border:1.5px solid var(--accent)}
-.diag b{color:var(--ink)}
+.diag-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.diag-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:20px 22px}
+.section-white .diag-card,.section-alt .diag-card{background:var(--surface)}
+.diag-card .diag-subject{display:block;color:var(--accent-ink);font-weight:700;font-size:.78rem;
+  letter-spacing:.06em;text-transform:uppercase;margin-bottom:7px}
+.diag-card p{font-size:.97rem}
+.diag-card p b{color:var(--ink)}
 .bio-table td{width:auto}.bio-table th[scope=row]{width:16%}
 .plan-day{color:var(--accent-ink);font-weight:700;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase}
 .bio-card .rotation b{width:auto;min-width:96px}
@@ -524,8 +492,8 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .hero-grid{gap:44px;padding:64px 28px 56px}
   .module-grid{grid-template-columns:1fr 1fr}
   .card-grid{grid-template-columns:1fr}
-  .split,.faq-grid,.support-grid,.routine-grid,.playbook-grid,.example-grid,.bio-grid2{grid-template-columns:1fr;gap:40px}
-  .diag{grid-template-columns:1fr}
+  .faq-grid,.support-grid,.routine-grid,.playbook-grid,.example-grid,.bio-grid2{grid-template-columns:1fr;gap:40px}
+  .diag-grid{grid-template-columns:1fr}
   .lab-cols{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
   .section{padding:76px 0}
@@ -567,7 +535,6 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .faq-aside{padding:28px 24px;border-radius:24px}
   .form-card{padding:28px 22px;border-radius:24px}
   .form-actions .btn{flex:1 1 100%}
-  .checklist-card{padding:10px 22px 24px;border-radius:24px}
   .countdown li{grid-template-columns:1fr;gap:3px}
   .rotation div{flex-direction:column;gap:2px}
   .tab-bar{border-radius:24px}
@@ -596,6 +563,6 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .section{padding:28px 0}
   .panel{display:block !important;margin-bottom:24px}
   details.faq .faq-body{display:block}
-  .module,.help-card,.free-card,.resource,.checklist-card{box-shadow:none;break-inside:avoid}
+  .module,.help-card,.free-card,.resource{box-shadow:none;break-inside:avoid}
   a{text-decoration:none;color:inherit}
 }
