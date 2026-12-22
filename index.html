@@ -7,7 +7,8 @@
 <meta name="description" content="Bridge2Engg — a transition and student support portal for first-year VTU / Karnataka engineering students moving from PUC to B.E./B.Tech." />
 <link rel="icon" href="data:," />
 <title>Bridge2Engg — 1st Year Transition &amp; Student Support</title>
-<link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,8 +26,9 @@
     </a>
     <div class="nav-links">
       <a href="#bridge-course">Bridge Course</a>
-      <a href="#academics">Academics</a>
+      <a href="#routine">Study Routine</a>
       <a href="#student-life">Student Life</a>
+      <a href="#exam-prep">Exam Prep</a>
       <a href="#faq">FAQ</a>
     </div>
     <a class="btn btn-help" href="#support">Get Help</a>
@@ -50,6 +52,14 @@
         <div><b>CIE + SEE</b><span>Marks are earned all semester, not in one final exam</span></div>
         <div><b>Attendance counts</b><span>Per subject, every week — check your college handbook</span></div>
       </div>
+      <nav class="quick-path" aria-label="Start here">
+        <b>New here? Start in this order — about 10 minutes total</b>
+        <ol>
+          <li><a href="#academics"><span class="step">1</span><span><strong>Reality check</strong> — how engineering differs from PUC</span></a></li>
+          <li><a href="#bridge-course"><span class="step">2</span><span><strong>Bridge modules</strong> — the four foundations to refresh first</span></a></li>
+          <li><a href="#first-30-days"><span class="step">3</span><span><strong>First-30-days checklist</strong> — tick off the settling-in tasks</span></a></li>
+        </ol>
+      </nav>
     </div>
 
     <aside class="rhythm-card" aria-label="How a semester actually runs">
@@ -208,6 +218,61 @@
   </div>
 </section>
 
+
+<!-- ================= WEEKLY ROUTINE ================= -->
+<section class="section" id="routine" aria-labelledby="routine-h">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">A week that works</span>
+      <h2 id="routine-h">A realistic weekly study routine (not a topper fantasy)</h2>
+      <p>You do not need six extra study hours a day. You need a repeatable rhythm that survives PG food, bus travel and a bad night&rsquo;s sleep. Copy this template, then shift the blocks to match your college hours.</p>
+    </div>
+    <div class="routine-grid">
+      <div class="routine-card">
+        <h3>One ordinary weekday</h3>
+        <p>Times are deliberately relative — anchor each block to your first class, not to a clock on this page.</p>
+        <table class="routine">
+          <thead><tr><th scope="col">Block</th><th scope="col">Do this</th><th scope="col">Why it works</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Before class<span class="dur">15 minutes</span></th><td data-label="Do this">Skim today&rsquo;s topic headings and yesterday&rsquo;s &ldquo;?&rdquo; doubts.</td><td class="why" data-label="Why it works">Lectures stick better when your brain already knows the map.</td></tr>
+            <tr><th scope="row">Classes &amp; labs<span class="dur">College hours</span></th><td data-label="Do this">Sit where you can hear. Note one worked example per topic, not every slide.</td><td class="why" data-label="Why it works">Copying slides is not studying; examples are what exams ask for.</td></tr>
+            <tr><th scope="row">After college<span class="dur">45–60 minutes</span></th><td data-label="Do this">Eat, rest, walk, call home. No guilt, no phone-scroll marathon.</td><td class="why" data-label="Why it works">A real break makes the evening block possible.</td></tr>
+            <tr><th scope="row">Lab record<span class="dur">30 minutes, same day</span></th><td data-label="Do this">Finish today&rsquo;s observation, calculations and graph while it is fresh.</td><td class="why" data-label="Why it works">Half the time of Sunday-night copying, and viva answers come free.</td></tr>
+            <tr><th scope="row">Deep study<span class="dur">2 × 45 minutes</span></th><td data-label="Do this">Two subjects only. Solve problems first, read theory to fill gaps. Phone in another corner.</td><td class="why" data-label="Why it works">Two focused subjects beat five subjects skimmed in panic.</td></tr>
+            <tr><th scope="row">Same-day recap<span class="dur">20 minutes</span></th><td data-label="Do this">Re-read today&rsquo;s notes, mark doubts with &ldquo;?&rdquo;, write tomorrow&rsquo;s first task.</td><td class="why" data-label="Why it works">This single habit prevents most &ldquo;I understood nothing this month&rdquo; moments.</td></tr>
+            <tr><th scope="row">Wind down<span class="dur">Fixed sleep time</span></th><td data-label="Do this">Social time, then lights out at roughly the same time — even before holidays.</td><td class="why" data-label="Why it works">Sleep is when the day&rsquo;s learning actually consolidates.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="side-stack">
+        <div class="side-card">
+          <h3>Rotate two subjects a day</h3>
+          <p style="margin-bottom:12px">An example pairing — swap in your actual subjects, keeping one heavy and one lighter subject together:</p>
+          <div class="rotation">
+            <div><b>Mon</b><span>Maths problems + Physics numericals</span></div>
+            <div><b>Tue</b><span>Programming practice + Electronics</span></div>
+            <div><b>Wed</b><span>Maths problems + Graphics / drawing</span></div>
+            <div><b>Thu</b><span>Programming practice + Physics theory</span></div>
+            <div><b>Fri</b><span>Weakest subject of the week + pending records</span></div>
+            <div><b>Sat</b><span>One previous-paper / mixed problem set, timed</span></div>
+            <div><b>Sun</b><span>Weekly review (1 hour), plan the week, then genuinely off</span></div>
+          </div>
+        </div>
+        <div class="side-card">
+          <h3>Make it yours, honestly</h3>
+          <ul>
+            <li><b>Long commute?</b> Move the recap to the bus — flashcards or re-reading one page of notes counts.</li>
+            <li><b>Missed a day?</b> Resume at the next block. Never &ldquo;double tomorrow&rdquo; — that is how routines die.</li>
+            <li><b>Exam week?</b> Keep sleep and meals fixed; only the deep-study subjects change.</li>
+            <li><b>Track attendance every Friday</b> alongside the weekly review — two minutes, per subject.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="routine-note"><b>The test of a good routine:</b> you can follow it on an average, slightly tired Tuesday — not only on your most motivated Sunday. If a block fails three days in a row, shrink the block; don&rsquo;t abandon the day.</p>
+  </div>
+</section>
+
 <!-- ================= CHALLENGES (pure-CSS tabs) ================= -->
 <section class="section" id="student-life" aria-labelledby="challenges-h">
   <div class="wrap">
@@ -349,7 +414,7 @@
 </section>
 
 <!-- ================= CHECKLIST + LETTERS ================= -->
-<section class="section section-white" aria-labelledby="checklist-h">
+<section class="section section-white" id="first-30-days" aria-labelledby="checklist-h">
   <div class="wrap split">
     <div>
       <div class="section-head" style="margin-bottom:22px">
@@ -462,6 +527,108 @@
   </div>
 </section>
 
+
+<!-- ================= EXAM PREP / LAB / FREE RESOURCES ================= -->
+<section class="section" id="exam-prep" aria-labelledby="exam-h" style="border-top:1px solid var(--border)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-tag">CIE, SEE, labs &amp; viva</span>
+      <h2 id="exam-h">Exam preparation without the all-night panic</h2>
+      <p>Internals reward steady weekly work; the semester-end exam rewards presentation and practice under time. Both are trainable — here is a calm plan for each, plus the lab habits that protect easy marks.</p>
+    </div>
+
+    <div class="playbook-grid">
+      <article class="playbook">
+        <span class="kicker">Continuous Internal Evaluation</span>
+        <h3>The 7-day CIE countdown</h3>
+        <p>Start when the test is announced, not the night before. One hour a day for a week beats eight hours of dread.</p>
+        <ol class="countdown">
+          <li><b>Day −7</b><span><b>Map the syllabus:</b> list units/topics, mark what you can already solve vs. only recognise.</span></li>
+          <li><b>Day −5</b><span><b>Problems first:</b> solve textbook and class examples closed-book; note every stuck step.</span></li>
+          <li><b>Day −3</b><span><b>Ask the doubts:</b> take your stuck list to the teacher or a classmate — specific questions get specific answers.</span></li>
+          <li><b>Day −2</b><span><b>One timed mock:</b> previous internal paper if available, full time limit, no phone.</span></li>
+          <li><b>Day −1</b><span><b>Formula &amp; diagram sheet only,</b> then sleep at your normal time. New topics tonight cost marks tomorrow.</span></li>
+          <li><b>After</b><span><b>Collect the paper</b> when shown, note where marks went, and file it — it is your SEE revision map.</span></li>
+        </ol>
+      </article>
+
+      <article class="playbook">
+        <span class="kicker">Semester End Examination</span>
+        <h3>The SEE: two calm weeks</h3>
+        <p>The SEE usually covers the full syllabus, so revision must be planned unit by unit — and answers are marked on clarity as much as correctness.</p>
+        <ol class="countdown">
+          <li><b>Week −2</b><span><b>Unit-wise sweep:</b> one unit per study block, previous-year questions alongside each unit.</span></li>
+          <li><b>Week −1</b><span><b>Full papers, timed:</b> at least two per subject, written by hand, in exam-like conditions.</span></li>
+          <li><b>Writing</b><span><b>Present for the examiner:</b> neat headings, labelled diagrams, units on every answer, steps shown even if the final value slips.</span></li>
+          <li><b>Choice</b><span><b>Read the whole paper first,</b> attempt your strongest questions early, and never leave a question blank — a partial method earns partial marks.</span></li>
+          <li><b>Logistics</b><span><b>Hall ticket, ID, calculator rules and reporting time</b> confirmed the day before, not at the gate.</span></li>
+        </ol>
+      </article>
+    </div>
+
+    <div class="lab-card">
+      <h3>Lab records &amp; viva: where easy marks hide</h3>
+      <p>Lab marks are rarely lost on hard theory. They leak away through late records, invented readings and viva silence. Three small habits protect almost all of them.</p>
+      <div class="lab-cols">
+        <div>
+          <h4>Before the lab</h4>
+          <ul>
+            <li>Read the <b>aim, apparatus and procedure</b> the previous evening — ten minutes is enough.</li>
+            <li>Know the <b>formula and units</b> you will use, and carry graph sheets / observation book ready.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>During the lab</h4>
+          <ul>
+            <li>Write <b>observations on the spot</b>; photograph readings and the circuit before dismantling.</li>
+            <li>Never invent readings — an honest error with correct method scores better than perfect-looking fiction.</li>
+            <li>Ask the instructor one genuine question; it is remembered at viva time.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>After the lab</h4>
+          <ul>
+            <li>Finish the <b>record within 24 hours</b>, graph included, while the experiment is still in your head.</li>
+            <li>Write a two-line <b>result + one source of error</b> in your own words.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="viva-strip"><b>Viva, demystified:</b> most questions are some version of <em>What did you do? Why this formula / component? What would change if this value doubled?</em> Prepare those three answers per experiment and you can face almost any viva calmly. If you truly don&rsquo;t know, say so plainly and offer what you do know — examiners reward honesty over bluffing.</p>
+    </div>
+
+    <div class="free-head">
+      <h3>Free resources worth your time</h3>
+      <p>Good help does not have to cost money. Start with these before paying for any course — and always match what you watch to your own syllabus unit.</p>
+    </div>
+    <div class="free-grid">
+      <article class="free-card">
+        <span class="best">Best for full subjects</span>
+        <h4>NPTEL &amp; SWAYAM</h4>
+        <p>Free online courses from IIT/IISc and other Indian institutions on the Government of India&rsquo;s SWAYAM platform (swayam.gov.in; NPTEL courses at nptel.ac.in). Learning is free; a certificate exam, if you want one, may carry a fee.</p>
+        <p class="use"><b>Use it like this:</b> pick one course matching your subject and watch only the week that matches your current unit.</p>
+      </article>
+      <article class="free-card">
+        <span class="best">Best for maths gaps</span>
+        <h4>Khan Academy</h4>
+        <p>Short, clear lessons and practice for calculus, matrices, vectors and trigonometry — ideal for repairing a specific PUC gap without rewatching a whole semester.</p>
+        <p class="use"><b>Use it like this:</b> search the exact topic you got stuck on, do the practice set, then return to your textbook problems.</p>
+      </article>
+      <article class="free-card">
+        <span class="best">Best for programming</span>
+        <h4>Official docs + free practice</h4>
+        <p>The official Python / C documentation and free practice platforms such as freeCodeCamp teach by doing. Short daily programs build more skill than long passive videos.</p>
+        <p class="use"><b>Use it like this:</b> one small program a day, typed yourself, then deliberately break and fix it.</p>
+      </article>
+      <article class="free-card">
+        <span class="best">Best for your college&rsquo;s pattern</span>
+        <h4>Library &amp; previous papers</h4>
+        <p>Your college library, department notice boards and seniors hold the most exam-relevant material of all: previous CIE/SEE papers, reference books and sample lab records.</p>
+        <p class="use"><b>Use it like this:</b> collect previous papers in week 2, not exam week, and solve one per subject before each CIE.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FAQ ================= -->
 <section class="section" id="faq" aria-labelledby="faq-h">
   <div class="wrap faq-grid">
@@ -537,6 +704,14 @@
         <div class="faq-body">
           <p>It helps, especially for programming practice, but it is not a day-one emergency in most colleges — computer labs, library systems and a phone cover the first weeks. If money is tight, ask your department about lab hours and any student laptop schemes before borrowing at high interest.</p>
           <p>If you do buy, a modest machine that runs a code editor and browser comfortably is enough for first year. Spend on reliability and battery, not gaming specifications.</p>
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary>How many hours should I study every day?</summary>
+        <div class="faq-body">
+          <p>For most first-years, <b>about two focused hours on a college day</b> — plus the 20-minute same-day recap and same-day lab record — is enough to stay comfortably ahead, provided it happens most days. Consistency beats weekend marathons: six steady days of two hours teach you more than one exhausted twelve-hour Sunday.</p>
+          <p>If you are catching up after illness or a bad internal, add one extra block temporarily rather than redesigning your whole life, and protect your sleep time while you do it. The <a href="#routine">weekly routine above</a> shows how the blocks fit together.</p>
         </div>
       </details>
 
@@ -679,7 +854,9 @@
         <ul class="footer-links">
           <li><a href="#bridge-course">Bridge course modules</a></li>
           <li><a href="#academics">PUC vs. engineering</a></li>
+          <li><a href="#routine">Weekly study routine</a></li>
           <li><a href="#student-life">Challenges &amp; solutions</a></li>
+          <li><a href="#exam-prep">CIE / SEE &amp; lab prep</a></li>
           <li><a href="#faq">FAQ &amp; quick help</a></li>
           <li><a href="#support">Support &amp; mentorship</a></li>
         </ul>
