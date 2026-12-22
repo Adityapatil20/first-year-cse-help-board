@@ -1,31 +1,38 @@
-# Bridge2Engg — 1st Year Transition & Student Support
+# Bridge2Engg — First-Year Transition and Student Support Guide
 
-A calm, empathetic orientation portal for first-year B.E. / B.Tech students in Karnataka (VTU) making the jump from PUC to engineering.
+**Live website:** https://adityapatil20.github.io/first-year-cse-help-board/
 
-Built with **pure HTML and CSS — zero JavaScript**.
+Bridge2Engg is an independent student guide for first-year B.E. / B.Tech students in Karnataka (VTU) moving from PUC to engineering. It explains how a semester is structured and gives specified, practical actions for attendance, CIE/SEE, study routine, hostel and family adjustment, scholarships, and asking for help early.
+
+Built with **pure HTML5 and CSS3 — zero JavaScript**, no frameworks, and no build step.
+
+> Independent student guide, updated December 2026. Bridge2Engg is not an official VTU, university, or college portal. Attendance thresholds, CIE minimums, condonation provisions, scholarship eligibility, and dates are institution- and scheme-dependent; verify every rule with your college handbook, department, and faculty mentor.
 
 ## Why this exists
 
-PUC rewards memorising a blueprint for one board exam. Engineering rewards self-study, continuous internals (CIE), lab work, and asking for help early. That shift catches a lot of capable students off guard — academically, financially, and personally. Bridge2Engg names those challenges honestly and gives practical first steps, instead of generic motivation.
+PUC rewards memorising a blueprint for one board exam. Engineering rewards self-study, continuous internals (CIE), laboratory work, and asking for help early. That shift catches capable students off guard — academically, financially, and personally. Bridge2Engg names those challenges plainly and states the next action, instead of offering generic motivation.
 
-## What's inside
+## What is inside
 
-- **PUC vs. Engineering reality check** — study style, evaluation, and attendance, side by side
-- **4-week bridge course roadmap**
-  1. Mathematics refresher (calculus, matrices, vectors, trigonometry)
-  2. Programming & logic foundations (flowcharts, C/Python basics)
-  3. Engineering physics & basic electronics
-  4. Communication & technical drafting
-- **Post-joining challenges, by category** — Academic & Study Shock · Family & Hostel Life · Time & Stress Management (pure-CSS radio tabs, no JS)
-- **First 30 Days survival checklist** — tickable checkboxes with a CSS-only progress counter
-- **Open letters from seniors** — reassurance about first internals, English-medium lectures, and family expectations
-- **FAQ accordion** — native `<details>` / `<summary>`, e.g. "What if I didn't take Computer Science in PUC?"
-- **Confidential support form** — optional/anonymous name, branch, category of concern, and message. The page stores nothing; submitting drafts the message in the student's own email app.
-- **Campus resources strip** — including Tele-MANAS **14416** and the UGC anti-ragging helpline **1800-180-5522**
+The website follows a systematic 01–11 structure:
+
+1. **Quick Answers** — identify the problem and follow the specified action, with worked attendance and CIE examples
+2. **Reality Check** — PUC versus engineering: study style, evaluation, and attendance
+3. **Bridge Modules** — a four-week plan to close the gap left by PUC: mathematics, programming and logic, engineering physics and basic electronics, communication and technical drafting
+4. **Study Routine** — a realistic weekly routine and subject rotation
+5. **Student Life** — common problems by category (academic difficulty; family, hostel and finance; time, stress and wellbeing) using pure-CSS radio tabs
+6. **First 30 Days** — a settling-in checklist with tickable checkboxes and a CSS-only progress counter
+7. **Examination Preparation** — CIE, SEE, laboratory records, and viva voce
+8. **Senior Stories** — illustrative student experiences, labelled as illustrative
+9. **FAQ** — native `<details>` / `<summary>` accordions, including attendance shortage, low CIE, backlog, language difficulty, and scholarship questions
+10. **Resources** — verified help beyond the page, including clickable SSP, SWAYAM, NPTEL, Khan Academy, and freeCodeCamp links
+11. **Support** — draft a support email, correctly addressed to a faculty mentor, counselling centre, or scholarship desk
+
+Helplines shown on the site: Tele-MANAS **14416**, UGC anti-ragging **1800-180-5522**, Emergency **112**.
 
 ## How to run
 
-No build step, no dependencies.
+No build step and no dependencies.
 
 1. Download `index.html` and `style.css` into the same folder.
 2. Open `index.html` in any browser.
@@ -37,21 +44,25 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 ```
 .
 ├── index.html   # All content and structure (semantic HTML5)
-└── style.css    # All styling, tabs, checklist and FAQ behaviour
+├── style.css    # All styling: layout, tabs, checklist, FAQ, responsive rules
+└── README.md    # This file
 ```
 
 ## Design notes
 
-- Palette: Deep Navy `#0F2A44`, Warm Off-White `#F8FAFC`, Calm Teal `#0D9488`
-- System sans-serif stack, 1.6 line-height, 8–12px card radius
-- Responsive, keyboard-navigable, with visible focus states and a skip-to-content link
-- Checklist ticks reset on reload — the page says so, rather than pretending to save
+- **Style: Premium Minimal** — calm, spacious layout with a soft off-white background, near-black text, and restrained navy/teal accents used only for action and priority
+- Slim translucent sticky header, pill-shaped actions, large rounded cards, and a centered hero: “Begin with clarity.”
+- System sans-serif stack with a clear type hierarchy and comfortable line-height
+- Responsive layout with a compact mobile header; headline and both primary actions are visible in the first mobile viewport
+- System light/dark mode, visible focus states, reduced-motion support, and print styles
+- Structured technical English throughout, with consistent CIE / SEE / IA / viva voce / mentor / counselling terminology
 
-## Limitations (honest ones)
+## Limitations (stated honestly)
 
-- No backend: the support form cannot collect or store submissions.
-- Checklist progress is not persisted.
-- Helpline numbers should be re-checked before each academic year.
+- No backend and no JavaScript: the support section drafts an email in the student's own email app. It stores nothing, sends nothing by itself, and is **not anonymous** — the student adds the correct official recipient before sending.
+- Checklist ticks reset on reload; the page says so rather than pretending to save progress.
+- Senior stories are illustrative composites, not verified testimonials.
+- Helpline numbers, scholarship dates, and academic rules should be re-checked each academic year.
 
 ## Future ideas
 
