@@ -37,9 +37,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);
-  font-size:16.5px;line-height:1.7;letter-spacing:-.004em;-webkit-font-smoothing:antialiased;
+  font-size:16.5px;line-height:1.7;letter-spacing:normal;-webkit-font-smoothing:antialiased;
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-h1,h2,h3,h4{color:var(--ink);line-height:1.2;margin:0;letter-spacing:-.022em}
+h1,h2,h3,h4{color:var(--ink);line-height:1.2;margin:0;letter-spacing:normal}
 p{margin:0} a{color:var(--accent-ink)} img,svg{display:block}
 ::selection{background:var(--accent-soft)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
@@ -74,7 +74,7 @@ textarea:focus-visible,summary:focus-visible,label:focus-visible{outline:2.5px s
 .mark-bg{fill:#111318;stroke:var(--border-strong);stroke-width:1}
 .mark-star{fill:#F7F7F5}
 .mark-v{fill:none;stroke:#14B8A6;stroke-width:4.6;stroke-linecap:round;stroke-linejoin:round}
-.brand-name{color:var(--ink);font-weight:650;font-size:1.22rem;line-height:1.12;letter-spacing:-.015em;display:block}
+.brand-name{color:var(--ink);font-weight:650;font-size:1.22rem;line-height:1.12;letter-spacing:normal;display:block}
 .brand-name span{color:var(--accent-ink)}
 .brand-sub{display:block;color:var(--body);font-size:.82rem;font-weight:600;line-height:1.3;margin-top:2px;letter-spacing:.005em;white-space:nowrap}
 .nav-links{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
@@ -92,7 +92,7 @@ body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(
 /* Buttons: pills */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;
   padding:12px 26px;border-radius:999px;font-weight:600;font-size:.97rem;text-decoration:none;
-  cursor:pointer;border:1px solid transparent;font-family:inherit;letter-spacing:-.01em;
+  cursor:pointer;border:1px solid transparent;font-family:inherit;letter-spacing:normal;
   transition:background .15s ease,border-color .15s ease,color .15s ease,transform .15s ease}
 .btn:active{transform:translateY(1px)}
 .btn-primary{background:var(--btn-bg);color:var(--btn-ink)}
@@ -115,7 +115,7 @@ body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(
   font-size:.83rem;color:var(--muted);font-weight:550;box-shadow:0 1px 2px rgba(17,19,24,.04)}
 .hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
 .hero h2{font-weight:650;font-size:clamp(2.7rem,6vw,4.4rem);
-  letter-spacing:-.038em;line-height:1.06;margin:28px 0 22px;text-wrap:balance}
+  letter-spacing:normal;line-height:1.06;margin:28px 0 22px;text-wrap:balance}
 .hero h2 em{font-style:normal;color:var(--accent-ink)}
 .hero-lead{font-size:1.14rem;line-height:1.72;max-width:40em;margin:0 auto;color:var(--body)}
 .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:34px 0 22px}
@@ -125,7 +125,7 @@ body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(
 .trust-strip .dot-sep{opacity:.5}
 .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:52px auto 0;max-width:880px;text-align:left}
 .hero-facts div{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
-.hero-facts b{display:block;color:var(--ink);font-size:1.05rem;font-weight:650;letter-spacing:-.015em;line-height:1.35}
+.hero-facts b{display:block;color:var(--ink);font-size:1.05rem;font-weight:650;letter-spacing:normal;line-height:1.35}
 .hero-facts span{color:var(--muted);font-size:.9rem;line-height:1.6;display:block;margin-top:6px}
 
 /* Semester panel */
@@ -159,7 +159,7 @@ body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(
 .section-tag .num{color:var(--btn-ink);background:var(--btn-bg);font-weight:650;font-size:.8rem;
   width:24px;height:24px;border-radius:50%;display:grid;place-items:center}
 .section-head h2{font-weight:650;font-size:clamp(1.9rem,3.6vw,2.7rem);
-  letter-spacing:-.032em;line-height:1.14;margin-bottom:16px;max-width:22em;text-wrap:balance}
+  letter-spacing:normal;line-height:1.14;margin-bottom:16px;max-width:22em;text-wrap:balance}
 .section-head>p{font-size:1.06rem;line-height:1.75;max-width:62ch}
 .tldr{margin-top:26px;background:var(--navy-soft);border-radius:var(--radius-sm);
   padding:18px 21px;font-size:.97rem;max-width:720px;line-height:1.68}
@@ -363,13 +363,13 @@ details.faq summary:hover{color:var(--accent-ink)}
 .resource p{font-size:.93rem;color:var(--muted);line-height:1.65}
 .resource .big-link{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:16px;
   font-weight:700;font-size:1.12rem;color:var(--ink);text-decoration:none;
-  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;letter-spacing:-.01em}
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere;letter-spacing:normal}
 .resource .big-link:hover{color:var(--accent-ink);text-decoration:underline;text-underline-offset:4px}
 .resource .sub-link{font-size:.91rem;margin-top:2px}
 .resource-note{margin-top:auto;padding-top:16px;font-size:.93rem}
 .resource-note b{color:var(--ink)}
 .free-head{max-width:720px;margin:64px 0 28px}
-.free-head h3{font-size:1.7rem;font-weight:650;letter-spacing:-.028em;margin-bottom:11px}
+.free-head h3{font-size:1.7rem;font-weight:650;letter-spacing:normal;margin-bottom:11px}
 .free-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .free-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
   padding:28px;display:flex;flex-direction:column;height:100%}
@@ -461,7 +461,7 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
 .myth{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--rose-ink)}
 .fact{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);
   display:block;margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
-.bio-subhead{font-size:1.55rem;font-weight:650;letter-spacing:-.025em;margin:44px 0 8px}
+.bio-subhead{font-size:1.55rem;font-weight:650;letter-spacing:normal;margin:44px 0 8px}
 .bio-sub{color:var(--muted);font-size:.98rem;margin-bottom:22px;max-width:68ch}
 .diag-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .diag-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:20px 22px}
@@ -670,21 +670,21 @@ details.more>summary small{display:block;color:var(--muted);font-weight:500;font
    keep working after the entrance finishes. */
 @keyframes riseIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
 @keyframes riseInTarget{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-@keyframes cardIn{from{opacity:0;transform:translateY(34px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes cardInTarget{from{opacity:0;transform:translateY(34px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes cardIn{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cardInTarget{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeOnly{from{opacity:0}to{opacity:1}}
 @keyframes slideDown{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}
 @keyframes popIn{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
 @keyframes orbDrift{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,34px) scale(1.14)}}
 @keyframes orbDriftAlt{from{transform:translate(0,0) scale(1.1)}to{transform:translate(-52px,26px) scale(.94)}}
 @keyframes novaFloat{0%,100%{transform:translateY(0) rotate(0deg) scale(1)}50%{transform:translateY(-16px) rotate(9deg) scale(1.07)}}
-@keyframes starPulse{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.07) rotate(4deg)}}
+@keyframes starPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 @keyframes badgePing{0%{opacity:.75;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.6)}}
 @keyframes underlineDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes drawLine{from{stroke-dashoffset:var(--dash,60)}to{stroke-dashoffset:0}}
 @keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes backTopFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes shineSweep{from{transform:translateX(-130%) skewX(-18deg)}to{transform:translateX(240%) skewX(-18deg)}}
+@keyframes shineSweep{from{transform:translateX(-130%)}to{transform:translateX(240%)}}
 
 /* Header, utility line and contents bar arrive first */
 .utility{animation:fadeOnly .8s ease backwards}
@@ -803,7 +803,7 @@ section:target :is(.quick-grid,.module-grid,.bio-grid3,.bio-grid2,.card-grid,.fr
   transition:background .18s ease,border-color .18s ease,color .18s ease,transform .22s cubic-bezier(.22,.8,.3,1),box-shadow .22s ease}
 .btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;pointer-events:none;
   background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);
-  transform:translateX(-130%) skewX(-18deg)}
+  transform:translateX(-130%)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(17,19,24,.16)}
 .btn:hover::after{animation:shineSweep .75s ease}
 .btn:active{transform:translateY(0) scale(.98)}
@@ -821,7 +821,7 @@ section:target :is(.quick-grid,.module-grid,.bio-grid3,.bio-grid2,.card-grid,.fr
   .start-step:hover{transform:translateY(-5px)}
   .bio-links a:hover{transform:translateY(-3px)}
   .q-icon,.module-icon,.pt-icon{transition:transform .3s cubic-bezier(.22,.8,.3,1)}
-  .quick-card:hover .q-icon,.module:hover .module-icon{transform:scale(1.12) rotate(-6deg)}
+  .quick-card:hover .q-icon,.module:hover .module-icon{transform:scale(1.12)}
   .quick-card .q-link,.free-card .ext,.bio-banner .bio-go{transition:transform .25s cubic-bezier(.22,.8,.3,1)}
   .quick-card:hover .q-link,.free-card:hover .ext{transform:translateX(5px)}
   .bio-banner{transition:transform .25s cubic-bezier(.22,.8,.3,1),box-shadow .25s ease}
@@ -863,7 +863,7 @@ details.faq[open] .faq-body,details.more[open] .more-body{
 @keyframes coverTwinkle{0%,100%{opacity:.45}50%{opacity:.95}}
 @keyframes coverFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-18px) rotate(10deg)}}
 @keyframes coverGradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-@keyframes coverShine{from{transform:translateX(-140%) skewX(-18deg)}to{transform:translateX(260%) skewX(-18deg)}}
+@keyframes coverShine{from{transform:translateX(-140%)}to{transform:translateX(260%)}}
 .cover{position:relative;overflow:hidden;isolation:isolate;min-height:100svh;
   display:flex;flex-direction:column;color:#E8EAF6;
   background:
@@ -910,7 +910,7 @@ details.faq[open] .faq-body,details.more[open] .more-body{
 .cover-brand{display:flex;align-items:center;gap:13px;text-decoration:none}
 .cover-brand .brand-mark{width:48px;height:48px;filter:drop-shadow(0 0 18px rgba(139,92,246,.55))}
 .cover-brand .mark-bg{stroke:rgba(255,255,255,.28)}
-.cover-brand-name{color:#fff;font-weight:700;font-size:1.42rem;line-height:1.1;letter-spacing:-.02em;display:block}
+.cover-brand-name{color:#fff;font-weight:700;font-size:1.42rem;line-height:1.1;letter-spacing:normal;display:block}
 .cover-brand-name span{color:#2DD4BF}
 .cover-brand-sub{display:block;color:#A7ADC4;font-size:.84rem;font-weight:550;margin-top:3px}
 .cover-top-note{color:#C9CDE0;font-size:.85rem;font-weight:600;white-space:nowrap;
@@ -924,7 +924,7 @@ details.faq[open] .faq-body,details.more[open] .more-body{
   animation:coverRise .7s cubic-bezier(.22,.8,.3,1) .05s backwards}
 .cover-badge .badge-star{color:#F9A8D4}
 .cover h1{color:#fff;font-weight:800;font-size:clamp(2.9rem,7.6vw,5.5rem);
-  letter-spacing:-.04em;line-height:1.04;margin:26px 0 0;text-wrap:balance;
+  letter-spacing:normal;line-height:1.04;margin:26px 0 0;text-wrap:balance;
   text-shadow:0 6px 44px rgba(0,0,0,.45);
   animation:coverRise .75s cubic-bezier(.22,.8,.3,1) .14s backwards}
 .cover-grad{background:linear-gradient(92deg,#F472B6,#A78BFA 38%,#60A5FA 72%,#2DD4BF);
@@ -943,7 +943,7 @@ details.faq[open] .faq-body,details.more[open] .more-body{
   animation:coverRise .7s cubic-bezier(.22,.8,.3,1) .46s backwards}
 .cover-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;
   min-height:54px;padding:14px 32px;border-radius:999px;font-weight:700;font-size:1rem;
-  text-decoration:none;letter-spacing:-.01em;
+  text-decoration:none;letter-spacing:normal;
   transition:transform .22s cubic-bezier(.22,.8,.3,1),box-shadow .22s ease,background .22s ease,border-color .22s ease}
 .cover-btn-primary{color:#fff;border:1px solid rgba(255,255,255,.35);
   background:linear-gradient(94deg,#DB2777,#7C3AED 52%,#2563EB);
@@ -974,7 +974,7 @@ details.faq[open] .faq-body,details.more[open] .more-body{
 .cover-card:nth-child(2) .cover-card-icon{color:#5EEAD4}
 .cover-card:nth-child(3) .cover-card-icon{color:#93C5FD}
 .cover-card:nth-child(4) .cover-card-icon{color:#C4B5FD}
-.cover-card strong{display:block;color:#fff;font-size:1.02rem;font-weight:730;letter-spacing:-.012em;line-height:1.35}
+.cover-card strong{display:block;color:#fff;font-size:1.02rem;font-weight:730;letter-spacing:normal;line-height:1.35}
 .cover-card span{display:block;color:#A7ADC4;font-size:.88rem;line-height:1.55;margin-top:5px}
 .cover-scroll{position:relative;z-index:2;text-align:center;color:#8B91AC;font-size:.82rem;font-weight:600;
   letter-spacing:.04em;padding:0 20px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
@@ -987,11 +987,11 @@ details.faq[open] .faq-body,details.more[open] .more-body{
   .cover-top-note{display:none}
   .cover-center{padding:18px 0 22px}
   .cover-badge{font-size:.8rem;padding:8px 15px}
-  .cover h1{font-size:2.58rem;margin-top:17px}
+  .cover h1{font-size:2.42rem;margin-top:17px}
   .cover-meaning{margin-top:15px;font-size:.9rem;gap:4px 10px}
   .cover-sub{font-size:.97rem;line-height:1.6;margin-top:9px}
   .cover-ctas{margin-top:20px;gap:10px;width:100%}
-  .cover-btn{flex:1 1 148px;min-height:52px;padding:13px 18px;font-size:.96rem}
+  .cover-btn{flex:1 1 148px;min-height:52px;padding:13px 12px;font-size:.92rem;white-space:nowrap}
   .cover-cards{grid-template-columns:1fr 1fr;gap:10px;margin-top:23px}
   .cover-card{padding:14px 13px;border-radius:16px}
   .cover-card-icon{width:34px;height:34px;margin-bottom:7px}
@@ -1379,6 +1379,33 @@ details.more>summary small{color:#A7ADC4}
   box-shadow:0 14px 34px rgba(124,58,237,.52),0 4px 16px rgba(219,39,119,.34)}
 .back-top:hover{opacity:1;color:#fff}
 .skip{background:var(--grad);color:#fff}
+
+/* ==================================================================
+   UPRIGHT TYPOGRAPHY — all writing stands straight and proper.
+   No italic, oblique or slanted text anywhere: emphasis, math
+   variables, quotes, captions, code and form text included.
+   Clean professional sans, normal letter-spacing, comfortable
+   line-height. Decorative stars may still float; text never tilts.
+   ================================================================== */
+*,*::before,*::after{font-style:normal;font-stretch:100%}
+html{font-synthesis-style:none}
+body{font-family:var(--sans);font-style:normal;letter-spacing:normal;line-height:1.65}
+h1,h2,h3,h4,h5,h6,p,span,a,li,td,th,figcaption,caption,blockquote,q,cite,
+em,i,dfn,var,address,small,strong,b,label,legend,summary,button,input,
+select,textarea,option,code,pre,kbd,samp,.brand-name,.cover-brand-name,
+.cover h1,.hero h2,.section-head h2{font-style:normal}
+em,i,cite,dfn,var,address,blockquote{font-style:normal}
+code,pre,kbd,samp,.formula{font-family:var(--mono);font-style:normal;letter-spacing:normal}
+button,input,select,textarea{font-family:inherit;font-style:normal;letter-spacing:normal}
+input::placeholder,textarea::placeholder{font-style:normal;opacity:1}
+h1,h2,h3,h4{letter-spacing:normal;line-height:1.2}
+.cover h1{letter-spacing:normal;line-height:1.12}
+.hero h2{letter-spacing:normal;line-height:1.12}
+.section-head h2{letter-spacing:normal;line-height:1.2}
+.brand-name,.cover-brand-name,.brand-sub,.cover-brand-sub{letter-spacing:normal}
+.btn,.cover-btn,.nav-links a,.contents-links a{letter-spacing:normal}
+.cover-sub,.hero-lead,.section-head>p{line-height:1.7}
+p,li,td,th{line-height:1.65}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

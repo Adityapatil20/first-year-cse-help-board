@@ -82,3 +82,5 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 - Opens with a dark glowing cover page explaining Via Nova (Latin for “new way”: Via = way/path, Nova = new star), with Enter Via Nova and Biology Pathway actions plus glass feature cards; pure CSS animations, zero JavaScript.
 
 - The whole website uses a dark glowing student-platform design: near-black navy background, pink/purple/blue/teal aurora glow, starfield, glass cards/header/contents, gradient headlines/buttons, dark tables/tabs/FAQ/support form; content preserved, pure CSS animations, zero JavaScript.
+
+- Typography is upright and proper throughout: no italic/oblique/slanted text, clean sans headings/body/buttons/cards/FAQ/form/code text with normal letter-spacing.
