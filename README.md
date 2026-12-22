@@ -76,3 +76,5 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 - About/maintainer line and GitHub issues feedback route with public-posting privacy warning
 - Back-to-top, improved focus, reduced-motion and print behaviour
 - Still pure HTML/CSS with zero JavaScript
+
+- CSS-only animations: hero entrance, floating Nova stars/orbs, staggered cards, animated SVG diagrams, hover lift/shine, nav underline sweeps; prefers-reduced-motion respected; zero JavaScript.
