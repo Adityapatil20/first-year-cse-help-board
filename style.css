@@ -1,4 +1,4 @@
-/* Bridge2Engg — Style B: Premium Minimal.
+/* Via Nova — Style B: Premium Minimal.
    Calm, spacious, premium product feel. Pure HTML and CSS.
    Zero JavaScript. No external resources. */
 :root{
@@ -66,12 +66,17 @@ textarea:focus-visible,summary:focus-visible,label:focus-visible{outline:2.5px s
   border-bottom:1px solid var(--border)}
 .nav{max-width:1120px;margin:0 auto;padding:0 28px;min-height:var(--header-h);
   display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;padding:8px 0;margin-right:auto}
-.brand-mark{width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;
-  color:var(--btn-ink);background:var(--btn-bg)}
-.brand-name{color:var(--ink);font-weight:650;font-size:1.14rem;line-height:1.1;letter-spacing:-.02em}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;padding:8px 0;margin-right:auto}
+/* Logo 1 — Nova Compass: near-black rounded square, off-white four-point
+   nova/compass star, teal V formed inside the star. */
+.brand-mark{width:34px;height:34px;flex:none;display:grid;place-items:center}
+.brand-mark svg{width:100%;height:100%;display:block}
+.mark-bg{fill:#111318;stroke:var(--border-strong);stroke-width:1}
+.mark-star{fill:#F7F7F5}
+.mark-v{fill:none;stroke:#2DD4BF;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.brand-name{color:var(--ink);font-weight:650;font-size:1.22rem;line-height:1.12;letter-spacing:-.015em;display:block}
 .brand-name span{color:var(--accent-ink)}
-.brand-sub{display:none}
+.brand-sub{display:block;color:var(--muted);font-size:.72rem;font-weight:550;line-height:1.3;margin-top:1px;letter-spacing:.01em}
 .nav-links{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
 .nav-links a{color:var(--muted);text-decoration:none;font-weight:550;font-size:.92rem;
   padding:8px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
@@ -138,7 +143,7 @@ body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(
 .rhythm-note{margin-top:22px;background:var(--accent-soft);border-radius:var(--radius-sm);
   padding:16px 19px;font-size:.95rem}
 .rhythm-note b{color:var(--ink)}
-.hero-bridge{position:relative;z-index:1;width:100%;height:44px;fill:none;stroke:var(--arc);stroke-width:1.3;pointer-events:none}
+.hero-motif{position:relative;z-index:1;width:100%;height:44px;fill:none;stroke:var(--arc);stroke-width:1.3;pointer-events:none}
 
 /* ===== Sections ===== */
 .section{padding:104px 0}
@@ -468,8 +473,12 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
 .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:52px;padding:72px 0 52px}
 .site-footer h3{color:#fff;font-size:.84rem;font-weight:700;
   letter-spacing:.07em;text-transform:uppercase;margin-bottom:18px}
-.site-footer .brand-name{color:#fff;font-size:1.5rem}
+.footer-lockup{display:flex;align-items:center;gap:13px}
+.site-footer .brand-mark{width:40px;height:40px}
+.site-footer .mark-bg{stroke:rgba(255,255,255,.22)}
+.site-footer .brand-name{color:#fff;font-size:1.55rem}
 .site-footer .brand-name span{color:#5EEAD4}
+.site-footer .brand-sub{color:#8A919D;font-size:.8rem}
 .footer-brand p{font-size:.94rem;margin-top:16px;max-width:37em;line-height:1.72}
 .footer-links{list-style:none;margin:0;padding:0}
 .footer-links li{margin-bottom:4px;font-size:.96rem}
@@ -510,8 +519,9 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .utility .sep{display:none}
   .nav{padding:6px 20px 8px;gap:0 10px}
   .brand{margin-right:0;padding:4px 0}
-  .brand-mark{width:30px;height:30px}
-  .brand-name{font-size:1.1rem}
+  .brand-mark{width:31px;height:31px}
+  .brand-name{font-size:1.16rem}
+  .brand-sub{display:none}
   .btn-help{margin-left:auto;min-height:40px;padding:8px 18px;font-size:.9rem}
   .nav-links{order:3;width:100%;justify-content:space-between}
   .nav-links a{padding:6px 7px;font-size:.85rem;min-height:34px}
@@ -525,7 +535,7 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .hero-facts div{padding:19px 21px}
   .rhythm-card{padding:30px 24px 26px;border-radius:24px}
   .rhythm li{padding-left:48px}
-  .hero-bridge{height:30px}
+  .hero-motif{height:30px}
   .section{padding:64px 0}
   .section-head{margin-bottom:36px}
   .quick-grid,.module-grid,.free-grid,.resource-grid{grid-template-columns:1fr}
@@ -557,7 +567,7 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
   .quick-card:hover,.module:hover,.help-card:hover,.free-card:hover,.resource:hover{transform:none}
 }
 @media print{
-  .site-header,.utility,.hero-ctas,.tab-bar,.form-actions,.hero-bridge,.quick-grid{display:none}
+  .site-header,.utility,.hero-ctas,.tab-bar,.form-actions,.hero-motif,.quick-grid{display:none}
   body{background:#fff}
   .hero{background:#fff}
   .hero-grid{padding:32px 0;text-align:left}

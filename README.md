@@ -1,16 +1,18 @@
-# Bridge2Engg — First-Year Transition and Student Support Guide
+# Via Nova — First-Year Transition and Student Support Guide
+
+**Via Nova** is Latin for “new way.” Tagline: *A new way into engineering.* Logo: **Nova Compass** — an off-white four-point nova/compass star with a teal V inside a near-black rounded square.
 
 **Live website:** https://adityapatil20.github.io/first-year-cse-help-board/
 
-Bridge2Engg is an independent student guide for first-year B.E. / B.Tech students in Karnataka (VTU) moving from PUC to engineering. It explains how a semester is structured and gives specified, practical actions for attendance, CIE/SEE, study routine, hostel and family adjustment, scholarships, and asking for help early.
+Via Nova is an independent student guide for first-year B.E. / B.Tech students in Karnataka (VTU) moving from PUC to engineering. It explains how a semester is structured and gives specified, practical actions for attendance, CIE/SEE, study routine, hostel and family adjustment, scholarships, and asking for help early.
 
 Built with **pure HTML5 and CSS3 — zero JavaScript**, no frameworks, and no build step.
 
-> Independent student guide, updated December 2026. Bridge2Engg is not an official VTU, university, or college portal. Attendance thresholds, CIE minimums, condonation provisions, scholarship eligibility, and dates are institution- and scheme-dependent; verify every rule with your college handbook, department, and faculty mentor.
+> Independent student guide, updated December 2026. Via Nova is not an official VTU, university, or college portal. Attendance thresholds, CIE minimums, condonation provisions, scholarship eligibility, and dates are institution- and scheme-dependent; verify every rule with your college handbook, department, and faculty mentor.
 
 ## Why this exists
 
-PUC rewards memorising a blueprint for one board exam. Engineering rewards self-study, continuous internals (CIE), laboratory work, and asking for help early. That shift catches capable students off guard — academically, financially, and personally. Bridge2Engg names those challenges plainly and states the next action, instead of offering generic motivation.
+PUC rewards memorising a blueprint for one board exam. Engineering rewards self-study, continuous internals (CIE), laboratory work, and asking for help early. That shift catches capable students off guard — academically, financially, and personally. Via Nova names those challenges plainly and states the next action, instead of offering generic motivation.
 
 ## What is inside
 
