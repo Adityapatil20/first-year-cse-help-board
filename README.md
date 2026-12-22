@@ -66,3 +66,13 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 
 - A real mentorship request backend with privacy safeguards
 - Branch-wise bridge modules and Kannada-language support
+
+## Quality upgrade
+
+- Sticky Contents 01–10 bar with mobile collapsible toggle
+- “Start here in 5 minutes” route and key-point summary boxes
+- Inline SVG diagrams for the PUC-to-engineering pathway, attendance/CIE examples, and Biology 30–60–90 timeline
+- Dated source notes: sources checked December 2026; verify current rules with your institution/VTU
+- About/maintainer line and GitHub issues feedback route with public-posting privacy warning
+- Back-to-top, improved focus, reduced-motion and print behaviour
+- Still pure HTML/CSS with zero JavaScript

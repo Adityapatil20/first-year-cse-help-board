@@ -47,6 +47,26 @@
   </nav>
 </header>
 
+<nav class="contents-bar" aria-label="Guide contents, sections 01 to 10">
+  <div class="wrap contents-inner">
+    <input type="checkbox" id="contents-toggle" aria-label="Show or hide guide contents">
+    <label class="contents-toggle" for="contents-toggle"><span>Contents · Sections 01–10</span><span class="chev" aria-hidden="true">⌄</span></label>
+    <span class="contents-label" aria-hidden="true">Contents</span>
+    <div class="contents-links">
+      <a href="#quick-answers" aria-label="01 Quick Answers"><b>01</b> Quick</a>
+      <a href="#academics" aria-label="02 Reality Check"><b>02</b> Reality</a>
+      <a href="#biology-pathway" aria-label="03 Biology Background Pathway"><b>03</b> Biology</a>
+      <a href="#bridge-course" aria-label="04 Bridge Modules"><b>04</b> Bridge</a>
+      <a href="#routine" aria-label="05 Study Routine"><b>05</b> Routine</a>
+      <a href="#student-life" aria-label="06 Student Life"><b>06</b> Life</a>
+      <a href="#exam-prep" aria-label="07 Examination Preparation"><b>07</b> Exams</a>
+      <a href="#faq" aria-label="08 Frequently Asked Questions"><b>08</b> FAQ</a>
+      <a href="#resources" aria-label="09 Resources"><b>09</b> Resources</a>
+      <a href="#support" aria-label="10 Support"><b>10</b> Support</a>
+    </div>
+  </div>
+</nav>
+
 <main id="main">
 <!-- ================= HERO ================= -->
 <div class="hero" id="top">
@@ -59,7 +79,7 @@
         <a class="btn btn-primary" href="#quick-answers">Start: Quick Answers</a>
         <a class="btn btn-ghost" href="#biology-pathway">Biology Background Pathway</a>
       </div>
-      <p class="trust-strip"><b>Independent student guide</b><span class="dot-sep" aria-hidden="true">·</span><span>Updated December 2026</span><span class="dot-sep" aria-hidden="true">·</span><span>Verify all rules with your institution</span></p>
+      <p class="trust-strip"><b>Independent student guide</b><span class="dot-sep" aria-hidden="true">·</span><span>Updated December 2026</span><span class="dot-sep" aria-hidden="true">·</span><span>Verify all rules with your institution</span><span class="dot-sep" aria-hidden="true">·</span><a href="#start-here"><b>Start here in 5 minutes ↓</b></a></p>
       <div class="hero-facts">
         <div><b>4 bridge modules</b><span>Mathematics, programming, physics and electronics, communication</span></div>
         <div><b>CIE + SEE</b><span>Marks accumulate throughout the semester, not in one final examination</span></div>
@@ -94,6 +114,16 @@
       <span class="section-tag"><span class="num">01</span> Quick Answers</span>
       <h2 id="quick-h">Identify your problem. Follow the specified action.</h2>
       <p>Select the situation that applies to you. Each card states the immediate action and links to the detailed procedure.</p>
+      <p class="tldr teal"><b>Key point</b>Choose one card only — the problem affecting you this week. Complete its first action today; read the rest of the guide afterwards.</p>
+    </div>
+    <div class="start-route" id="start-here">
+      <h3>Start here in 5 minutes</h3>
+      <p>New to Via Nova, or short on time? This is the complete route. Everything else on this page is detail behind these three steps.</p>
+      <div class="start-steps">
+        <a class="start-step" href="#quick-answers"><span class="mins">Minute 0–1</span><b>1 · Name your problem</b><span>Pick the Quick Answer card below that matches your situation — attendance, CIE, backlog, fees, hostel or language.</span></a>
+        <a class="start-step" href="#faq"><span class="mins">Minutes 1–3</span><b>2 · Verify three facts</b><span>Your attendance per subject, your CIE total so far, and your mentor&rsquo;s hours. Exact figures replace rumour.</span></a>
+        <a class="start-step" href="#biology-pathway"><span class="mins">Minutes 3–5</span><b>3 · Take one specified action</b><span>Biology background? Attempt the diagnostic questions in Section 03. Otherwise, book the mentor conversation or start Bridge Module 1.</span></a>
+      </div>
     </div>
     <a class="bio-banner" href="#biology-pathway">
       <span><b>From a biology / PCMB background?</b><span>Start with the diagnostic questions and 30–60–90 day catch-up plan in Section 03 — before comparing yourself with PCM classmates.</span></span>
@@ -150,6 +180,33 @@
       <p class="tldr"><b>Key point</b>Engineering assessment is continuous, attendance is calculated per subject, and self-study is a formal requirement — not an optional supplement.</p>
     </div>
 
+
+    <figure class="diagram" aria-labelledby="pathway-h">
+      <h3 id="pathway-h">The pathway, at a glance</h3>
+      <svg viewBox="0 0 1000 225" role="img" aria-label="Diagram: PUC, then a four-week bridge, then CIE and laboratory work through the semester, then the SEE semester end examination.">
+        <rect class="d-node" x="8" y="42" width="218" height="128" rx="24"/>
+        <text class="d-title" x="117" y="94" text-anchor="middle">PUC</text>
+        <text class="d-sub" x="117" y="128" text-anchor="middle">board-exam</text>
+        <text class="d-sub" x="117" y="156" text-anchor="middle">preparation</text>
+        <path class="d-arrow" d="M234 106 H262"/><path class="d-arrowhead" d="M262 96 L282 106 L262 116 Z"/>
+        <rect class="d-node-accent" x="290" y="42" width="218" height="128" rx="24"/>
+        <text class="d-title" x="399" y="94" text-anchor="middle">Bridge</text>
+        <text class="d-sub" x="399" y="128" text-anchor="middle">4 weeks ·</text>
+        <text class="d-sub" x="399" y="156" text-anchor="middle">Section 04</text>
+        <path class="d-arrow" d="M516 106 H544"/><path class="d-arrowhead" d="M544 96 L564 106 L544 116 Z"/>
+        <rect class="d-node" x="572" y="42" width="218" height="128" rx="24"/>
+        <text class="d-title" x="681" y="94" text-anchor="middle">CIE + Labs</text>
+        <text class="d-sub" x="681" y="128" text-anchor="middle">marks all</text>
+        <text class="d-sub" x="681" y="156" text-anchor="middle">semester</text>
+        <path class="d-arrow" d="M798 106 H826"/><path class="d-arrowhead" d="M826 96 L846 106 L826 116 Z"/>
+        <rect class="d-node" x="854" y="42" width="138" height="128" rx="24"/>
+        <text class="d-title" x="923" y="94" text-anchor="middle">SEE</text>
+        <text class="d-sub" x="923" y="128" text-anchor="middle">final</text>
+        <text class="d-sub" x="923" y="156" text-anchor="middle">examination</text>
+      </svg>
+      <figcaption>Engineering is not one final examination. The bridge weeks repair PUC gaps, CIE and laboratory marks accumulate weekly, and the SEE completes the subject total.</figcaption>
+    </figure>
+
     <div class="table-card">
       <table class="reality">
         <thead><tr><th scope="col">&nbsp;</th>
@@ -182,6 +239,24 @@
       <p class="table-foot"><b>Verification note:</b> attendance thresholds, CIE minimums and condonation rules differ between VTU-affiliated and autonomous institutions and between schemes. Your college handbook, department notice and faculty mentor supersede every general guide, including this one.</p>
     </div>
 
+
+    <figure class="diagram" aria-labelledby="numbers-h">
+      <h3 id="numbers-h">The two numbers to track every week</h3>
+      <svg viewBox="0 0 1000 305" role="img" aria-label="Bar diagram. Attendance example: 34 of 45 classes equals 75.6 percent, below an illustrative 85 percent threshold marker. CIE example: a minimum of 20 of 50 marks equals 40 percent, marked on the bar. Both thresholds are scheme-dependent illustrations.">
+        <text class="d-title" x="40" y="42" font-size="27">Attendance example — 34 of 45 = 75.6%</text>
+        <rect class="d-track" x="40" y="62" width="920" height="36" rx="18"/>
+        <rect class="d-bar-warn" x="40" y="62" width="696" height="36" rx="18"/>
+        <line class="d-marker" x1="822" y1="50" x2="822" y2="112"/>
+        <text class="d-marker-label" x="822" y="140" text-anchor="middle">illustrative 85% threshold</text>
+        <text class="d-title" x="40" y="198" font-size="27">CIE example — minimum 20 of 50 = 40%</text>
+        <rect class="d-track" x="40" y="218" width="920" height="36" rx="18"/>
+        <rect class="d-bar" x="40" y="218" width="368" height="36" rx="18"/>
+        <line class="d-marker" x1="408" y1="206" x2="408" y2="268"/>
+        <text class="d-marker-label" x="408" y="296" text-anchor="middle">illustrative CIE minimum</text>
+      </svg>
+      <figcaption>Illustrative figures from the worked examples below — not your institution&rsquo;s rule. Your threshold and CIE minimum depend on your scheme; confirm both with your department.</figcaption>
+    </figure>
+
     <div class="example-grid">
       <article class="example attendance">
         <span class="kicker">Worked Example · Attendance</span>
@@ -208,6 +283,8 @@
         <p class="verify">CIE structure and minimums are scheme-dependent. Verify the current VTU or autonomous-institution regulation applicable to your batch.</p>
       </article>
     </div>
+    <p class="source-note"><span class="src-label">Sources checked December 2026; verify current rules with your institution/VTU</span>
+      Attendance thresholds, condonation and CIE/SEE minimums are set by your university scheme and institution, and change by batch. Check the current notice on the official <a href="https://vtu.ac.in/en/category/administration/page/2/" target="_blank" rel="noopener noreferrer">VTU circulars &amp; notifications ↗</a>, then confirm the figure that applies to you with your <a href="#resources">faculty mentor (Section 09)</a>. This guide deliberately states no single threshold as universal.</p>
   </div>
 </section>
 
@@ -303,6 +380,26 @@
 
     <h3 class="bio-subhead">The 30–60–90 day catch-up plan</h3>
     <p class="bio-sub">Run this alongside regular classes, inside the routine in Section 05. It replaces unfocused extra hours; it is not added on top of them.</p>
+    <figure class="diagram" aria-labelledby="timeline-h">
+      <h3 id="timeline-h">90 days, three phases</h3>
+      <svg viewBox="0 0 1000 240" role="img" aria-label="Timeline diagram: days 1 to 30 repair foundations, days 31 to 60 match the syllabus, days 61 to 90 convert practice into examination marks.">
+        <line class="d-line" x1="90" y1="92" x2="910" y2="92"/>
+        <circle class="d-node-accent" cx="185" cy="92" r="50"/>
+        <text class="d-num" x="185" y="105" text-anchor="middle">30</text>
+        <circle class="d-node-accent" cx="500" cy="92" r="50"/>
+        <text class="d-num" x="500" y="105" text-anchor="middle">60</text>
+        <circle class="d-node-accent" cx="815" cy="92" r="50"/>
+        <text class="d-num" x="815" y="105" text-anchor="middle">90</text>
+        <text class="d-sub" x="185" y="172" text-anchor="middle">Days 1–30</text>
+        <text class="d-title" x="185" y="208" text-anchor="middle" font-size="27">Repair foundations</text>
+        <text class="d-sub" x="500" y="172" text-anchor="middle">Days 31–60</text>
+        <text class="d-title" x="500" y="208" text-anchor="middle" font-size="27">Match the syllabus</text>
+        <text class="d-sub" x="815" y="172" text-anchor="middle">Days 61–90</text>
+        <text class="d-title" x="815" y="208" text-anchor="middle" font-size="27">Convert to marks</text>
+      </svg>
+      <figcaption>One phase at a time. Do not attempt timed examination papers in week one, and do not still be repairing PUC topics in week twelve.</figcaption>
+    </figure>
+
     <div class="bio-grid3">
       <article class="bio-card">
         <span class="plan-day">Days 1–30 · Repair foundations</span>
@@ -336,6 +433,9 @@
       </article>
     </div>
 
+    <details class="more">
+      <summary><span>Daily routine and branch fit, in detail<small>Open when you are planning your week or choosing a branch direction.</small></span></summary>
+      <div class="more-body">
     <div class="bio-grid2">
       <article class="bio-card">
         <h3>Daily and weekly routine</h3>
@@ -358,6 +458,8 @@
         <p>Branch-change rules, where they exist, are institution-specific and usually depend on first-year results. Ask your mentor for the written rule rather than relying on senior-student accounts.</p>
       </article>
     </div>
+      </div>
+    </details>
 
     <div class="bio-card">
       <h3>When to ask faculty or your mentor — this week, not after results</h3>
@@ -503,6 +605,7 @@
       <span class="section-tag"><span class="num">06</span> Student Life</span>
       <h2 id="challenges-h">Common problems, stated plainly, with specified remedies</h2>
       <p>Select the category that applies to you. Each problem below is common, survivable, and easier to resolve when identified early.</p>
+      <p class="tldr"><b>Key point</b>Sleep, meals and attendance collapse before marks do. Repair the routine first, then the subject.</p>
     </div>
     <div class="tabs">
       <input class="tab-input" type="radio" name="challenge-tab" id="tab-academic" aria-label="Academic Difficulty" checked>
@@ -635,6 +738,7 @@
       <span class="section-tag"><span class="num">07</span> Examination Preparation</span>
       <h2 id="exam-h">CIE, SEE, laboratory records and viva voce</h2>
       <p>Internal assessment rewards steady weekly work. The semester-end examination rewards timed practice and clear presentation. Both are trainable skills with specified procedures.</p>
+      <p class="tldr teal"><b>Key point</b>CIE: start seven days before, problems first. SEE: two timed papers per subject. Laboratory: record within 24 hours, prepare three viva answers.</p>
     </div>
     <div class="playbook-grid">
       <article class="playbook exam">
@@ -680,6 +784,8 @@
       </div>
       <p class="viva-strip"><b>Viva voce, specified:</b> most questions are variants of <em>What did you do? Why this formula or component? What changes if this value doubles?</em> Prepare those three answers for each experiment. If you do not know, state so plainly and offer what you do know. Examiners reward honesty over bluffing.</p>
     </div>
+    <p class="source-note"><span class="src-label">Sources checked December 2026; verify current rules with your institution/VTU</span>
+      CIE structure, SEE eligibility and laboratory assessment follow your scheme&rsquo;s regulations. Confirm current circulars on the official <a href="https://vtu.ac.in/en/category/administration/page/2/" target="_blank" rel="noopener noreferrer">VTU circulars &amp; notifications ↗</a> and your department notice board before relying on any figure in this section.</p>
   </div>
 </section>
 
@@ -691,6 +797,7 @@
         <span class="section-tag"><span class="num">08</span> Frequently Asked Questions</span>
         <h2 id="faq-h">Questions first-year students ask quietly</h2>
         <p>Select a question to expand it. If your question is not listed, use the support procedure in Section 10.</p>
+        <p class="tldr"><b>Key point</b>Almost every answer below ends the same way: obtain the exact figure, then meet your mentor this week.</p>
       </div>
       <aside class="faq-aside">
         <h3>Before You Panic, Verify Three Facts</h3>
@@ -716,6 +823,7 @@
         <div class="faq-body">
           <p>First, obtain the exact per-subject figure from the student portal and calculate your position using the worked example in Section 02. Many VTU-affiliated colleges specify a threshold in the region of 85% per subject, with limited condonation for genuine medical or official reasons; autonomous institutions set their own thresholds.</p>
           <p><b>Action this week:</b> meet your faculty mentor with the figures, submit medical certificates promptly if illness was the cause, and attend every remaining class in the affected subject. Early disclosure gives the institution options; silence removes them.</p>
+          <p class="src-line">Sources checked December 2026; verify current rules with your institution/VTU — <a href="https://vtu.ac.in/en/category/administration/page/2/" target="_blank" rel="noopener noreferrer">VTU circulars &amp; notifications ↗</a></p>
         </div>
       </details>
       <details class="faq" id="faq-low-cie">
@@ -765,6 +873,7 @@
         <div class="faq-body">
           <p>Usually not. Most state and institutional schemes operate on annual cycles, and some permit late applications with supporting documents. Visit the scholarship desk and ask specifically: what am I eligible for, when does the next cycle open, and which documents must be ready?</p>
           <p>Prepare the documents folder now, and check the official Karnataka State Scholarship Portal linked in Section 09. The next deadline then becomes an administrative task rather than an emergency.</p>
+          <p class="src-line">Sources checked December 2026; verify current rules with your institution/VTU — <a href="https://ssp.karnataka.gov.in/" target="_blank" rel="noopener noreferrer">Karnataka State Scholarship Portal (SSP) ↗</a></p>
         </div>
       </details>
     </div>
@@ -778,6 +887,7 @@
       <span class="section-tag"><span class="num">09</span> Resources</span>
       <h2 id="resources-h">Verified help beyond this page</h2>
       <p>Save these numbers and links before you need them. Every helpline below is free to contact and requires no institutional permission.</p>
+      <p class="tldr teal"><b>Key point</b>Save 14416, 1800-180-5522 and 112 in your phone now, and record your mentor&rsquo;s hours in week one.</p>
     </div>
     <div class="resource-grid">
       <article class="resource urgent">
@@ -785,18 +895,21 @@
         <p>Ragging is prohibited and treated seriously. The national helpline is free, confidential and answered continuously.</p>
         <a class="big-link" href="tel:18001805522">1800-180-5522</a>
         <p class="sub-link">Email: <a href="mailto:helpline@antiragging.in">helpline@antiragging.in</a></p>
+        <span class="src-line">Source: <a href="https://www.ugc.gov.in/Bureaus/bureaus_details?EwV4Rtmy2xJ7nuhP3MYqbpwm5MTBRSa5u2ipRdltuUyFjWrFzzpgGJ8NP4j5915h" target="_blank" rel="noopener noreferrer">UGC Anti-Ragging Cell ↗</a> · checked December 2026</span>
       </article>
       <article class="resource teal">
         <h3>Tele-MANAS — Mental Health</h3>
         <p>The Government of India mental-health helpline. Free, confidential, available in many languages, at any hour. Your college counselling centre is the local alternative and requires no referral.</p>
         <a class="big-link" href="tel:14416">14416</a>
         <p class="sub-link">Free and confidential, 24×7</p>
+        <span class="src-line">Source: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321522&amp;reg=3&amp;lang=1" target="_blank" rel="noopener noreferrer">Press Information Bureau, Tele-MANAS ↗</a> · checked December 2026</span>
       </article>
       <article class="resource">
         <h3>Karnataka State Scholarship Portal</h3>
         <p>The official Government of Karnataka portal for pre-matric and post-matric scholarship schemes. Check eligibility, documents and current last dates there, and also visit your college scholarship desk.</p>
         <a class="big-link" href="https://ssp.karnataka.gov.in/" target="_blank" rel="noopener noreferrer">ssp.karnataka.gov.in ↗</a>
         <p class="sub-link">Official portal; dates change each cycle</p>
+        <span class="src-line">Sources checked December 2026; verify current rules with your institution/VTU and the SSP notice for your scheme.</span>
       </article>
       <article class="resource">
         <h3>Faculty Mentor Hours</h3>
@@ -805,6 +918,9 @@
       </article>
     </div>
 
+    <details class="more">
+      <summary><span>Free learning resources — SWAYAM, NPTEL, Khan Academy, freeCodeCamp<small>Open when you need a course or practice set for a specific subject gap.</small></span></summary>
+      <div class="more-body">
     <div class="free-head">
       <h3>Free Learning Resources</h3>
       <p>Effective assistance does not require payment. Use these established platforms before purchasing any course, and always match material to your current syllabus unit.</p>
@@ -839,6 +955,8 @@
         <a class="ext" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">Open freeCodeCamp ↗</a>
       </article>
     </div>
+      </div>
+    </details>
     <p class="emergency-line"><b>In immediate danger, call <a href="tel:112">112</a> first.</b> Helplines, forms and procedures come after you are safe.</p>
   </div>
 </section>
@@ -867,6 +985,8 @@
           <span><b>If the matter is urgent, do not wait for email</b><span>Call Tele-MANAS on <a href="tel:14416">14416</a>, Anti-Ragging on <a href="tel:18001805522">1800-180-5522</a>, or Emergency <a href="tel:112">112</a>, or attend the counselling centre in person.</span></span>
         </li>
       </ul>
+      <p class="source-note"><span class="src-label">Corrections to this guide are different</span>
+        Spotted an error or a broken link in Via Nova itself? That is public feedback, not confidential support: use the <a href="https://github.com/Adityapatil20/first-year-cse-help-board/issues/new" target="_blank" rel="noopener noreferrer">GitHub issue page ↗</a>. <b>Do not post private or personal details there</b> — anything written in a GitHub issue is public. Personal problems belong with your mentor, counselling centre or the helplines above.</p>
     </div>
 
     <form class="form-card" action="mailto:?subject=Via%20Nova%20support%20request" method="post" enctype="text/plain">
@@ -916,6 +1036,7 @@
   </div>
 </section>
 </main>
+<a class="back-top" href="#top" aria-label="Back to top">↑ Top</a>
 
 <!-- ================= FOOTER ================= -->
 <footer class="site-footer">
@@ -930,6 +1051,7 @@
           </span>
         </span>
         <p>Via Nova — Latin for &lsquo;the new road&rsquo; — is an independent transition guide for first-year engineering students in Karnataka, including a biology-background pathway. Updated December 2026.</p>
+        <p><b style="color:#fff">About:</b> an independent student guide, maintained via GitHub user <a href="https://github.com/Adityapatil20/first-year-cse-help-board" target="_blank" rel="noopener noreferrer">Adityapatil20 ↗</a>. It is not an official VTU, university or college publication.</p>
       </div>
       <nav aria-label="Footer navigation">
         <h3>Guide Contents</h3>
@@ -955,6 +1077,16 @@
           <li><span class="when">End of semester —</span> SEE timetable, hall ticket, laboratory record submission</li>
           <li><span class="when">Immediately —</span> <a href="tel:112">Emergency 112</a> · <a href="tel:14416">Tele-MANAS 14416</a></li>
         </ul>
+      </div>
+    </div>
+    <div class="about-feedback">
+      <div>
+        <h3>About Via Nova</h3>
+        <p>An independent student guide for first-year B.E./B.Tech students in Karnataka, maintained via GitHub user <a href="https://github.com/Adityapatil20/first-year-cse-help-board" target="_blank" rel="noopener noreferrer">Adityapatil20 ↗</a>. Sources checked December 2026; verify current rules with your institution/VTU.</p>
+      </div>
+      <div>
+        <h3>Feedback &amp; Corrections</h3>
+        <p>Found an error, an outdated rule or a broken link? <a href="https://github.com/Adityapatil20/first-year-cse-help-board/issues/new" target="_blank" rel="noopener noreferrer">Open a GitHub issue ↗</a> with the section number and the correction. <span class="warn">GitHub issues are public — never post private, personal or confidential details there.</span> For personal support, use <a href="#support">Section 10</a> or Tele-MANAS <a href="tel:14416">14416</a> instead.</p>
       </div>
     </div>
     <div class="footer-base">
