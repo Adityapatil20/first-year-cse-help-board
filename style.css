@@ -1733,3 +1733,44 @@ table.reality td b.zone-danger,table.reality td b.zone-critical{font-weight:720}
   .module,.help-card,.free-card,.resource{box-shadow:none;break-inside:avoid}
   a{text-decoration:none;color:inherit}
 }
+
+/* ==================================================================
+   MOBILE CONTENTS NAVIGATION FIX — tapping a Contents option (for
+   example 06 Routine) must visibly scroll to that section.
+   Root cause: on phones the contents bar was sticky AND, at 400px
+   and below, its expanded list became one tall column. The sticky
+   expanded menu therefore covered almost the whole viewport, so the
+   target section scrolled underneath it and the tap looked like it
+   did nothing except highlight the link.
+   Fix (pure CSS): on mobile the contents bar is static, so it
+   scrolls away when a link is tapped; the expanded list stays a
+   compact two-column grid at every phone width; the header nav fits
+   on one row so its real height matches --header-h; and anchor
+   targets land just below the sticky header, heading in view.
+   ================================================================== */
+@media (max-width:680px){
+  :root{--header-h:96px}
+  html{scroll-padding-top:calc(var(--header-h) + 12px)}
+  section[id],details[id],div[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
+  /* Header nav links fit on a single row (no orphan second row),
+     keeping the sticky header at the height scroll-margin expects. */
+  .nav-links{flex-wrap:nowrap;gap:0;justify-content:space-between}
+  .nav-links a{padding:6px 5px;font-size:.82rem;min-height:34px;white-space:nowrap}
+  /* Contents bar no longer sticks over the destination. */
+  .contents-bar{position:static;top:auto;z-index:auto}
+  .contents-inner{padding-top:6px;padding-bottom:6px}
+  .contents-toggle{min-height:40px}
+  #contents-toggle:checked~.contents-links{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;
+    width:100%;padding-bottom:8px}
+  .contents-links a{
+    min-width:0;min-height:40px;padding:7px 10px;border-radius:11px;
+    font-size:.86rem;line-height:1.3;white-space:nowrap}
+  .contents-links a b{flex:none}
+}
+@media (max-width:400px){
+  /* Two compact columns even on narrow phones — never one tall list. */
+  #contents-toggle:checked~.contents-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contents-links a{padding:7px 8px;font-size:.83rem}
+  .nav-links a{padding:6px 4px;font-size:.8rem}
+}

@@ -88,3 +88,4 @@ Or host it as a static site (GitHub Pages: repo **Settings → Pages → Deploy 
 - Mobile text wrapping is protected so headings/labels such as Attendance never break letter-by-letter vertically; comparison tables stack into full-width readable rows on small screens.
 
 - 11/10 upgrade: 14 guided sections with Choose Your Path (6 personalised paths), Branch Explorer, Coding Starter Roadmap, Campus Life Essentials with Kannada phrases, Semester Survival Kit, subject-wise Resource Hub and mentor message templates. Pure HTML/CSS only, zero JavaScript; run by opening index.html with style.css in the same folder, or use the single via-nova.html file.
+- Mobile Contents navigation fix: contents bar scrolls away on phones, compact two-column contents grid, sections land below sticky header.
