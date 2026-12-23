@@ -65,3 +65,4 @@ Works offline. On mobile, the Contents bar opens as a compact two-column
 grid and tapping a section (for example 06 Routine) lands with that section's
 heading visible.
 - Theme: Black + Silver White minimal premium (pure black background, silver borders/accents, white buttons).
+- Design polish: Apple-style minimal spacing and typography in pure HTML/CSS, keeping Via Nova identity.
