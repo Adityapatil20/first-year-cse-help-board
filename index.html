@@ -47,6 +47,15 @@
         <a class="cover-btn cover-btn-primary" href="#top">Enter Via Nova <span aria-hidden="true">→</span></a>
         <a class="cover-btn cover-btn-ghost" href="#choose-path">Choose Your Path</a>
       </div>
+      <nav class="cover-problems" aria-label="Go straight to help for a problem">
+        <p class="cover-problems-label">Facing a problem now? Go straight to it:</p>
+        <div class="cover-problems-grid">
+          <a class="cover-problem-btn" href="#attendance-zones">Low attendance</a>
+          <a class="cover-problem-btn" href="#cie-recovery">Failed a test</a>
+          <a class="cover-problem-btn" href="#coding-roadmap">Weak in coding</a>
+          <a class="cover-problem-btn" href="#student-life">Hostel problems</a>
+        </div>
+      </nav>
       <div class="cover-cards">
         <div class="cover-card">
           <span class="cover-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
@@ -722,7 +731,7 @@
             <td data-label="Specified solution"><b>Use your biology method:</b> reaction and process flowcharts, labelled diagrams, and spaced recall of definitions. Add the engineering application — corrosion, water treatment, materials — to each topic, because viva voce asks for it.</td>
             <td data-label="Proof you are ready">You explain what the process is, why it matters in engineering, and one numerical based on it.</td></tr>
           <tr><th scope="row">Coding</th>
-            <td data-label="Specified solution"><b>30 minutes daily, typed by you.</b> Flowchart first, pseudocode second, code third. Trace every program on paper before running it. Deliberately introduce an error each week and debug it; debugging is the assessed skill.</td>
+            <td data-label="Specified solution"><b>30 minutes on Monday, Wednesday and Friday, typed by you.</b> Use the same 30-minute slot for physics numericals on Tuesday and Thursday. Flowchart first, pseudocode second, code third. Trace every program on paper before running it. Deliberately introduce an error each week and debug it; debugging is the assessed skill.</td>
             <td data-label="Proof you are ready">You write a loop-and-condition program from a blank screen and predict its output before running it.</td></tr>
           <tr><th scope="row">Drawing</th>
             <td data-label="Specified solution"><b>Two sheets per week.</b> Begin with household objects — bottle, chair, phone — in front, top and side views, then move to syllabus projections. Neatness, line weight and dimensioning carry marks independent of complexity.</td>
@@ -758,9 +767,9 @@
         <span class="plan-day">Days 1–30 · Repair foundations</span>
         <h3>Close the diagnostic gaps</h3>
         <ul>
-          <li>Daily: 45 minutes mathematics problems + 30 minutes coding or physics numericals, alternating.</li>
+          <li>Daily: 45 minutes mathematics problems + 30 minutes of coding on Monday, Wednesday and Friday, with physics numericals in that slot on Tuesday and Thursday.</li>
           <li>Weekly: two drawing sheets; rewrite the formula sheet from memory.</li>
-          <li>Complete Bridge Modules 1 and 2 (Section 05) in the first two weeks.</li>
+          <li>If the bridge modules were not done before college, complete Bridge Modules 1 and 2 (Section 05) in the first two weeks — one per week, in place of part of your study block.</li>
           <li>Meet your faculty mentor once and state your background plainly.</li>
         </ul>
       </article>
@@ -770,7 +779,7 @@
         <ul>
           <li>Shift practice to current-semester units; use PUC material only when a step is missing.</li>
           <li>Solve previous internal-assessment questions for each unit before the CIE.</li>
-          <li>Write one small program per day without copying; keep a log of errors and fixes.</li>
+          <li>Write one small program in each 30-minute coding session on Monday, Wednesday and Friday, without copying; keep physics numericals on Tuesday and Thursday, and keep a log of errors and fixes.</li>
           <li>Compare your CIE result with the class average, not with the topper.</li>
         </ul>
       </article>
@@ -840,7 +849,7 @@
     <div class="section-head">
       <span class="section-tag"><span class="num">05</span> Bridge Modules</span>
       <h2 id="bridge-h">Four weeks to close the gap left by PUC</h2>
-      <p>You are not required to complete the first-semester syllabus before college begins. You require the specific foundations that first-semester subjects assume. One module per week, approximately one hour per day, is sufficient.</p>
+      <p>You are not required to complete the first-semester syllabus before college begins. You require the specific foundations that first-semester subjects assume. The modules are best done in the four weeks before college — one module per week, approximately one hour per day. If classes have already started, do one module per week in place of part of your study block (Section 06), rather than adding it on top of your routine.</p>
       <p class="tldr silver"><b>Method</b>Reactivate prior knowledge through problem-solving. Do not re-read entire PUC textbooks. Record exactly where you become stuck; that record is your study plan.</p>
     </div>
     <div class="module-grid">
@@ -903,7 +912,7 @@
       <span class="section-tag"><span class="num">06</span> Study Routine</span>
       <h2 id="routine-h">A realistic weekly routine, not a topper fantasy</h2>
       <p>You do not require six additional study hours per day. You require a repeatable rhythm that survives PG food, bus travel and a poor night&rsquo;s sleep. Adopt this template, then shift the blocks to match your college timetable.</p>
-      <p class="tldr"><b>Standard</b>Approximately two focused hours on a college day, plus a 20-minute same-day review and same-day laboratory record, maintained on most days.</p>
+      <p class="tldr"><b>Standard</b>About 2 hours of focused study on a normal college day, and about 2.5 hours on lab days including the laboratory record — maintained on most days. The blocks below, including the 20-minute same-day review, make up that total; they are not added on top of it.</p>
     </div>
     <div class="routine-grid">
       <div class="routine-card">
@@ -1336,8 +1345,8 @@
       <p class="tldr alert"><b>Rules are institution- and scheme-dependent</b>Attendance thresholds, CIE minimums, condonation and backlog rules are set by your university scheme and institution and change by batch. Every figure below is an illustrative example — confirm the exact rule that applies to you with your mentor and department office.</p>
     </div>
 
-    <h3 class="bio-subhead">Attendance danger zones</h3>
-    <p class="bio-sub">Let <b>T</b> be your institution&rsquo;s attendance threshold for a subject (many VTU-affiliated colleges specify a figure in the region of 85% per subject; autonomous institutions set their own). Find your zone per subject, every Friday.</p>
+    <h3 class="bio-subhead" id="attendance-zones">Attendance danger zones</h3>
+    <p class="bio-sub">Let <b>T</b> be your college&rsquo;s attendance threshold for a subject (many VTU-affiliated colleges specify a figure in the region of 85% per subject; autonomous institutions set their own). The zones below are measured in percentage points from T. Find your zone per subject, every Friday.</p>
     <div class="table-card">
       <table class="reality">
         <thead><tr>
@@ -1347,16 +1356,16 @@
         </tr></thead>
         <tbody>
           <tr><th scope="row">Safe buffer</th>
-            <td data-label="What it means"><b class="zone-safe">T + 5% or above.</b> You can absorb illness or a family emergency without panic.</td>
+            <td data-label="What it means"><b class="zone-safe">Safe: T + 5 percentage points or above.</b> You can absorb illness or a family emergency without panic.</td>
             <td data-label="Specified action">Maintain. Spend the buffer only on genuine need, never on routine bunking.</td></tr>
           <tr><th scope="row">Watch zone</th>
-            <td data-label="What it means"><b class="zone-watch">Between T and T + 4%.</b> Eligible today, one bad week from trouble.</td>
+            <td data-label="What it means"><b class="zone-watch">Watch: T to below T + 5 percentage points.</b> Eligible today, one bad week from trouble.</td>
             <td data-label="Specified action">Attend every class in this subject for two weeks. Recheck every Friday.</td></tr>
           <tr><th scope="row">Danger zone</th>
-            <td data-label="What it means"><b class="zone-danger">Between T − 5% and T − 1%.</b> Below threshold, but recovery is still realistic if classes remain.</td>
+            <td data-label="What it means"><b class="zone-danger">Danger: T − 5 percentage points to below T.</b> Below threshold, but recovery is still realistic if classes remain.</td>
             <td data-label="Specified action">Meet your mentor this week with exact figures. Attend everything; ask about condonation rules and documentation.</td></tr>
           <tr><th scope="row">Critical zone</th>
-            <td data-label="What it means"><b class="zone-critical">Below T − 5%.</b> SEE eligibility for this subject is at genuine risk.</td>
+            <td data-label="What it means"><b class="zone-critical">Critical: below T − 5 percentage points.</b> SEE eligibility for this subject is at genuine risk.</td>
             <td data-label="Specified action">Mentor and department office immediately. Bring medical/official documents if applicable. Do not wait for the shortage list.</td></tr>
         </tbody>
       </table>
@@ -1364,7 +1373,7 @@
     </div>
 
     <div class="survival-grid">
-      <article class="example cie">
+      <article class="example cie" id="cie-recovery">
         <span class="kicker">CIE Marks Planner</span>
         <h3>Know your target before the last internal</h3>
         <p>CIE structure varies by scheme — internal tests, quizzes, assignments and lab components combine differently. Confirm your components and minimum from your department, then plan backwards.</p>
@@ -1582,7 +1591,7 @@ Remaining needed: 35 − 8 = 27 from 35 marks.</div>
       <details class="faq" id="faq-hours">
         <summary>How many hours should I study each day?</summary>
         <div class="faq-body">
-          <p>For most first-year students, <b>approximately two focused hours on a college day</b>, plus the 20-minute same-day review and same-day laboratory record, is sufficient when maintained on most days. Six steady days of two hours produce more learning than one exhausted twelve-hour Sunday.</p>
+          <p>For most first-year students, <b>about 2 hours of focused study on a normal college day</b> is sufficient when maintained on most days, and <b>about 2.5 hours on lab days, including the laboratory record</b>. The 20-minute same-day review is part of that total, not added on top of it. Six steady days of about two hours produce more learning than one exhausted twelve-hour Sunday.</p>
           <p>If you are recovering from illness or a poor internal assessment, add one temporary study block rather than redesigning your entire routine, and protect your sleep time. See Section 06.</p>
         </div>
       </details>
