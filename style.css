@@ -3768,3 +3768,44 @@ section[id],details[id],div[id],h3[id],article[id],main[id]{scroll-margin-top:0}
   .contents-inner:has(#contents-toggle:focus-visible){
     outline:2.5px solid var(--accent);outline-offset:3px}
 }
+
+/* ===== Four-section edition =====
+   The 10 biology chapters are condensed into exactly four main
+   sections after the empty cover: 01 Start Here, 02 Learn the
+   Concepts, 03 Your Weekly Plan, 04 Finish Strong. Header nav,
+   Contents island, island status and footer list only these four.
+   Old chapter ids remain as inner anchors so earlier links land
+   in the right section. Pure CSS, zero JavaScript. */
+.section{padding:76px 0}
+.section-head{margin-bottom:38px}
+.bio-subhead{margin-top:40px}
+.anchor{display:block;height:0;scroll-margin-top:calc(var(--header-h) + 14px)}
+body:has(#start-here:target) .st-default,body:has(#learn:target) .st-default,
+body:has(#weekly-plan:target) .st-default,body:has(#finish-strong:target) .st-default{display:none}
+body:has(#start-here:target) .st-start-here,body:has(#learn:target) .st-learn,
+body:has(#weekly-plan:target) .st-weekly,body:has(#finish-strong:target) .st-finish{display:inline}
+body:has(#start-here:target) .nav-links a[href="#start-here"],
+body:has(#learn:target) .nav-links a[href="#learn"],
+body:has(#weekly-plan:target) .nav-links a[href="#weekly-plan"],
+body:has(#finish-strong:target) .nav-links a[href="#finish-strong"]{background:rgba(255,255,255,.12);color:var(--ink)}
+html:has(#theme-light:checked) body:has(#start-here:target) .nav-links a[href="#start-here"],
+html:has(#theme-light:checked) body:has(#learn:target) .nav-links a[href="#learn"],
+html:has(#theme-light:checked) body:has(#weekly-plan:target) .nav-links a[href="#weekly-plan"],
+html:has(#theme-light:checked) body:has(#finish-strong:target) .nav-links a[href="#finish-strong"]{background:rgba(0,0,0,.08);color:#1D1D1F}
+.quick-links{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 4px}
+.quick-links a{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:999px;
+  border:1px solid var(--border-strong);color:var(--ink);font-weight:650;font-size:.93rem;text-decoration:none;background:var(--surface)}
+.quick-links a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.quick-links a.primary{background:var(--btn-bg);color:var(--btn-ink);border-color:transparent}
+.resource-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:6px}
+.resource-list article{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);padding:20px 22px}
+.section-alt .resource-list article{background:var(--surface)}
+.resource-list h4{font-size:1.02rem;font-weight:650;margin-bottom:6px}
+.resource-list p{font-size:.94rem;color:var(--muted);line-height:1.62}
+.resource-list a{display:inline-flex;align-items:center;min-height:42px;margin-top:8px;font-weight:650;font-size:.94rem;color:var(--accent-ink);text-decoration:none}
+.resource-list a:hover{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:680px){
+  .section{padding:56px 0}
+  .resource-list{grid-template-columns:1fr}
+  .quick-links a{flex:1 1 42%;justify-content:center;text-align:center}
+}

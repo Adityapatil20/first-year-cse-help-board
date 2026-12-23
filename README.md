@@ -1,18 +1,16 @@
 # Via Nova — Biology Pathway to Engineering
 
-A pure HTML/CSS website for PCB/PCMB students entering first-year B.E./B.Tech.
+A pure HTML/CSS website for PCB/PCMB students entering first-year B.E./B.Tech, condensed into 4 sections.
 
-## What it contains
-- Why a biology background works in engineering
-- Strengths, exact gaps and a 30-minute diagnostic
-- Nine-step concept-learning method
-- Subject roadmap: Mathematics, Physics, Chemistry, Programming and Engineering Drawing
-- Weekly timetable and 30–60–90 day plan
-- Branch fit, common mistakes, mentor guidance and templates
-- Free resources, Biology FAQ and final readiness
+## Sections
+1. Start Here — strengths, exact gaps and 30-minute diagnostic
+2. Learn the Concepts — nine-step method and subject roadmap
+3. Your Weekly Plan — timetable and 30–60–90 day plan
+4. Finish Strong — branch fit, mentor templates, resources, FAQ and readiness
 
 ## Design and technology
 - Black + Silver White Apple-style minimal design
+- Header and Contents at the top; empty intro cover reserved for wallpaper/photo
 - Pure HTML and CSS only — zero JavaScript
 - Dark/Light theme toggle (resets to Dark on reload)
 - Responsive for mobile and desktop
