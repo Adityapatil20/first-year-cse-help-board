@@ -38,7 +38,7 @@ section[id],details[id],div[id]{scroll-margin-top:calc(var(--header-h) + 78px)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,
 textarea:focus-visible,summary:focus-visible,label:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px;border-radius:6px}
 
-/* ===== Utility line: helplines, quiet ===== */
+/* ===== Utility line, quiet ===== */
 .utility{background:transparent;color:var(--muted);font-size:.8rem}
 .utility-inner{max-width:1120px;margin:0 auto;padding:10px 28px 2px;display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}
 .utility .portal-id{margin-right:auto;font-size:.8rem}
@@ -70,12 +70,12 @@ textarea:focus-visible,summary:focus-visible,label:focus-visible{outline:2.5px s
   padding:8px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
   transition:background .15s ease,color .15s ease}
 .nav-links a:hover{color:var(--ink);background:var(--bg-alt)}
-body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
-body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
-body:has(#routine:target) .nav-links a[href="#routine"],
-body:has(#student-life:target) .nav-links a[href="#student-life"],
-body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
-body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(--bg-alt)}
+body:has(#why-biology:target) .nav-links a[href="#why-biology"],
+body:has(#concept-method:target) .nav-links a[href="#concept-method"],
+body:has(#roadmap:target) .nav-links a[href="#roadmap"],
+body:has(#timetable:target) .nav-links a[href="#timetable"],
+body:has(#plan-90:target) .nav-links a[href="#plan-90"],
+body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{color:var(--ink);background:var(--bg-alt)}
 
 /* Buttons: pills */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;
@@ -157,7 +157,7 @@ body:has(#faq:target) .nav-links a[href="#faq"]{color:var(--ink);background:var(
 .tldr.alert{background:var(--alert-soft);color:var(--alert-ink)}
 .tldr.alert b{color:var(--alert-ink)}
 
-/* ===== Quick answers ===== */
+/* ===== Chapter cards ===== */
 .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .quick-card{display:flex;flex-direction:column;gap:8px;background:var(--surface);
   border:1px solid var(--border);border-radius:var(--radius);padding:28px;
@@ -208,7 +208,7 @@ table{width:100%;border-collapse:collapse}
 .example li b,.example p b{color:var(--ink)}
 .example .verify{margin-top:15px;font-size:.89rem;color:var(--muted)}
 
-/* ===== Bridge modules ===== */
+/* ===== Chapter modules ===== */
 .module-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .module{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
   padding:34px;display:flex;flex-direction:column;height:100%}
@@ -230,7 +230,7 @@ table{width:100%;border-collapse:collapse}
 .module-ready{margin-top:15px;font-size:.9rem;color:var(--muted)}
 .module-ready b{color:var(--accent-ink)}
 
-/* ===== Study routine ===== */
+/* ===== Weekly timetable ===== */
 .routine-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:start}
 .routine-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
   overflow:hidden}
@@ -259,6 +259,7 @@ table{width:100%;border-collapse:collapse}
 /* ===== Challenge tabs (pure CSS, segmented pill) ===== */
 .tabs{position:relative}
 .tab-input{position:absolute;width:24px;height:24px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#theme-light{top:112px}
 .tab-bar{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:36px;background:var(--bg-alt);
   border-radius:999px;padding:5px}
 .section-white .tab-bar{background:var(--bg)}
@@ -294,7 +295,7 @@ table{width:100%;border-collapse:collapse}
   text-transform:uppercase;margin-bottom:6px;color:var(--silver-ink)}
 .tel-inline{font-weight:700;font-size:1.03rem}
 
-/* ===== Examination preparation ===== */
+/* ===== Examination-format practice ===== */
 .playbook-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
 .playbook{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
   padding:34px;display:flex;flex-direction:column;height:100%}
@@ -370,10 +371,6 @@ details.faq summary:hover{color:var(--accent-ink)}
 .free-card .ext{display:inline-flex;align-items:center;gap:6px;min-height:42px;margin-top:14px;
   font-weight:650;font-size:.94rem;text-decoration:none;color:var(--accent-ink)}
 .free-card .ext:hover{text-decoration:underline;text-underline-offset:4px}
-.emergency-line{margin-top:28px;text-align:center;font-size:.97rem;
-  background:var(--danger-soft);color:var(--danger-ink);
-  border-radius:var(--radius);padding:18px 22px}
-.emergency-line a{font-weight:800;color:var(--danger-ink)}
 
 /* ===== Support ===== */
 .support-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
@@ -481,6 +478,7 @@ fieldset.field{border:0;margin:0 0 20px;padding:0}
 .contents-links a:hover{color:var(--ink);background:var(--bg-alt)}
 .contents-toggle{display:none}
 #contents-toggle{position:absolute;width:24px;height:24px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#theme-light{top:112px}
 #contents-toggle:focus-visible~.contents-toggle{outline:2.5px solid var(--accent);outline-offset:3px}
 section:target .section-tag{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 
@@ -1054,12 +1052,12 @@ textarea:focus-visible,summary:focus-visible,label:focus-visible{outline-color:#
 .brand-sub{color:#A8A8A8}
 .nav-links a{color:#C4C4C4}
 .nav-links a:hover{color:#fff;background:rgba(255,255,255,0.077)}
-body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
-body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
-body:has(#routine:target) .nav-links a[href="#routine"],
-body:has(#student-life:target) .nav-links a[href="#student-life"],
-body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
-body:has(#faq:target) .nav-links a[href="#faq"]{color:#fff;background:rgba(255,255,255,0.11);
+body:has(#why-biology:target) .nav-links a[href="#why-biology"],
+body:has(#concept-method:target) .nav-links a[href="#concept-method"],
+body:has(#roadmap:target) .nav-links a[href="#roadmap"],
+body:has(#timetable:target) .nav-links a[href="#timetable"],
+body:has(#plan-90:target) .nav-links a[href="#plan-90"],
+body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{color:#fff;background:rgba(255,255,255,0.11);
   box-shadow:inset 0 0 0 1px rgba(255,255,255,0.193)}
 .nav-links a::after,.contents-links a::after{background:var(--grad)}
 
@@ -1215,8 +1213,6 @@ section:target .section-tag{border-color:#F2F2F2;
 .resource .big-link{color:#fff}
 .resource .big-link:hover{color:#F2F2F2}
 .resource-note b{color:#fff}
-.emergency-line{background:var(--danger-soft);border:1px solid rgba(255,255,255,0.209);color:#F2F2F2}
-.emergency-line a{color:#DCDCDC}
 .bio-links a{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.24);color:#F5F5F5}
 .bio-links a:hover{border-color:rgba(255,255,255,0.34);color:#F2F2F2;
   box-shadow:0 10px 26px rgba(255,255,255,0.132)}
@@ -1482,8 +1478,8 @@ table.reality td,table.routine td{min-width:0}
 
 
 /* ==================================================================
-   11/10 UPGRADE — Choose Your Path, Branch Explorer, Coding Roadmap,
-   Campus Essentials, Semester Survival Kit, subject resources,
+   11/10 UPGRADE — Biology chapters,
+   subject resources,
    message templates. Same black and silver glass system, upright text,
    no word ever breaks letter-by-letter, zero JavaScript.
    ================================================================== */
@@ -1561,7 +1557,7 @@ table.reality td,table.routine td{min-width:0}
 .route-diagram figcaption{color:#A8A8A8;font-size:.92rem;margin-top:8px}
 .route-diagram svg{width:100%;height:auto}
 
-/* Branch explorer + campus + subject resources */
+/* Branch fit + subject resources */
 .branch-grid,.campus-grid,.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .branch-card,.campus-card,.subject-card{background:var(--glass);border:1px solid var(--glass-border);
   border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;height:100%;
@@ -1639,7 +1635,7 @@ table.reality td,table.routine td{min-width:0}
   border-radius:var(--radius-sm);padding:13px 16px;font-size:.91rem;color:#EDEDED}
 .phase-proof b{color:#F2F2F2}
 
-/* Survival kit */
+/* Chapter notes */
 .survival-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
 .zone-safe{color:#F2F2F2}.zone-watch{color:#E8E8E8}.zone-danger{color:#DCDCDC}.zone-critical{color:#FFFFFF}
 table.reality td b.zone-safe,table.reality td b.zone-watch,
@@ -1806,12 +1802,12 @@ textarea:focus-visible,summary:focus-visible,label:focus-visible,
 .contents-links a:hover b{color:#FFFFFF}
 .contents-toggle .chev{color:#E8E8E8}
 .nav-links a:hover{background:rgba(255,255,255,.10)}
-body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
-body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
-body:has(#routine:target) .nav-links a[href="#routine"],
-body:has(#student-life:target) .nav-links a[href="#student-life"],
-body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
-body:has(#faq:target) .nav-links a[href="#faq"]{background:rgba(255,255,255,.12);
+body:has(#why-biology:target) .nav-links a[href="#why-biology"],
+body:has(#concept-method:target) .nav-links a[href="#concept-method"],
+body:has(#roadmap:target) .nav-links a[href="#roadmap"],
+body:has(#timetable:target) .nav-links a[href="#timetable"],
+body:has(#plan-90:target) .nav-links a[href="#plan-90"],
+body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{background:rgba(255,255,255,.12);
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.30)}
 .hero{background:
   radial-gradient(820px 460px at 50% -150px,rgba(255,255,255,.10),transparent 70%),
@@ -1980,7 +1976,7 @@ details.faq:target{border-color:#E8E8E8;
    Restraint over decoration: pure black, silver hairlines, flat
    surfaces, generous whitespace, large refined headlines, quiet
    grey body text, white pill actions and chevron text links.
-   Pure HTML/CSS, zero JavaScript. All 14 sections preserved.
+   Pure HTML/CSS, zero JavaScript. All biology chapters preserved.
    ================================================================== */
 :root{
   --bg:#000000; --bg-alt:#0A0A0A; --surface:#121212;
@@ -2035,12 +2031,12 @@ body::before{display:none}
 .nav-links a{color:#D6D6D6;font-size:.88rem;font-weight:500;padding:7px 11px;min-height:36px}
 .nav-links a:hover{color:#fff;background:transparent}
 .nav-links a::after,.contents-links a::after{display:none}
-body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
-body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
-body:has(#routine:target) .nav-links a[href="#routine"],
-body:has(#student-life:target) .nav-links a[href="#student-life"],
-body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
-body:has(#faq:target) .nav-links a[href="#faq"]{color:#fff;background:transparent;box-shadow:none}
+body:has(#why-biology:target) .nav-links a[href="#why-biology"],
+body:has(#concept-method:target) .nav-links a[href="#concept-method"],
+body:has(#roadmap:target) .nav-links a[href="#roadmap"],
+body:has(#timetable:target) .nav-links a[href="#timetable"],
+body:has(#plan-90:target) .nav-links a[href="#plan-90"],
+body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{color:#fff;background:transparent;box-shadow:none}
 
 /* Contents: quiet translucent strip */
 .contents-bar{background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);
@@ -2240,9 +2236,8 @@ section:target .section-tag{border:0;box-shadow:none;color:#F5F5F7}
 .module-task b,.branch-suits b,.free-card .use b,.script b{color:#A8A8A8}
 .chip{background:transparent;border:1px solid rgba(255,255,255,.16);color:#D6D6D6}
 .chip.free,.chip.official{background:transparent;color:#E8E8E8;border-color:rgba(255,255,255,.28)}
-.emergency-line,.routine-note,.kit-note{background:rgba(255,255,255,.06);
+.routine-note,.kit-note{background:rgba(255,255,255,.06);
   border:1px solid rgba(255,255,255,.12);color:#E8E8E8;border-radius:16px}
-.emergency-line a{color:#fff}
 .bio-links a{background:transparent;border:1px solid rgba(255,255,255,.22);color:#F5F5F7}
 .bio-links a:hover{border-color:rgba(255,255,255,.45);color:#fff;box-shadow:none;transform:none}
 .source-note{border-radius:16px;padding:22px 24px}
@@ -2476,9 +2471,9 @@ details.more>summary small{color:#86868B}
       (Nova mark, Via Nova, live section readout, nav, Get Help).
       The readout is pure CSS: body:has(section:target).
    2. Contents island: expandable pill under the header showing all
-      14 sections; static (never sticky) so an expanded island can
+      10 chapters; static (never sticky) so an expanded island can
       never cover the destination it scrolls to.
-   3. Help island: bottom floating pill (Mentor / Helpline / FAQ),
+   3. Help island: bottom floating pill (Mentor / Support / FAQ),
       with footer clearance and back-to-top raised above it.
    4. Cover island: animated pill badge on the cover only.
    ================================================================== */
@@ -2504,43 +2499,43 @@ section[id],details[id],div[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
 @keyframes islandPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.78)}}
 .island-status span{display:none}
 .island-status .st-default{display:inline}
-body:has(#quick-answers:target) .st-default,
-body:has(#choose-path:target) .st-default,
-body:has(#academics:target) .st-default,
-body:has(#biology-pathway:target) .st-default,
-body:has(#bridge-course:target) .st-default,
-body:has(#routine:target) .st-default,
-body:has(#branch-explorer:target) .st-default,
-body:has(#coding-roadmap:target) .st-default,
-body:has(#student-life:target) .st-default,
-body:has(#survival-kit:target) .st-default,
-body:has(#exam-prep:target) .st-default,
-body:has(#faq:target) .st-default,
-body:has(#resources:target) .st-default,
-body:has(#support:target) .st-default{display:none}
-body:has(#quick-answers:target) .st-quick,
-body:has(#choose-path:target) .st-path,
-body:has(#academics:target) .st-reality,
-body:has(#biology-pathway:target) .st-biology,
-body:has(#bridge-course:target) .st-bridge,
-body:has(#routine:target) .st-routine,
-body:has(#branch-explorer:target) .st-branches,
-body:has(#coding-roadmap:target) .st-coding,
-body:has(#student-life:target) .st-campus,
-body:has(#survival-kit:target) .st-survival,
-body:has(#exam-prep:target) .st-exams,
-body:has(#faq:target) .st-faq,
-body:has(#resources:target) .st-resources,
-body:has(#support:target) .st-support{display:inline}
+body:has(#why-biology:target) .st-default,
+body:has(#diagnostic:target) .st-default,
+body:has(#concept-method:target) .st-default,
+body:has(#why-biology:target) .st-default,
+body:has(#concept-method:target) .st-default,
+body:has(#roadmap:target) .st-default,
+body:has(#branch-fit:target) .st-default,
+body:has(#roadmap:target) .st-default,
+body:has(#timetable:target) .st-default,
+body:has(#plan-90:target) .st-default,
+body:has(#plan-90:target) .st-default,
+body:has(#resources-faq:target) .st-default,
+body:has(#resources-faq:target) .st-default,
+body:has(#mentor:target) .st-default{display:none}
+body:has(#why-biology:target) .st-why,
+body:has(#diagnostic:target) .st-diagnostic,
+body:has(#concept-method:target) .st-method,
+body:has(#why-biology:target) .st-why,
+body:has(#concept-method:target) .st-method,
+body:has(#roadmap:target) .st-roadmap,
+body:has(#branch-fit:target) .st-branch,
+body:has(#roadmap:target) .st-roadmap,
+body:has(#timetable:target) .st-timetable,
+body:has(#plan-90:target) .st-plan,
+body:has(#plan-90:target) .st-plan,
+body:has(#resources-faq:target) .st-resources,
+body:has(#resources-faq:target) .st-resources,
+body:has(#mentor:target) .st-mentor{display:inline}
 .nav-links{margin-left:auto}
 .nav-links a{border-radius:999px}
 .nav-links a:hover{background:rgba(255,255,255,.08)}
-body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
-body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
-body:has(#routine:target) .nav-links a[href="#routine"],
-body:has(#student-life:target) .nav-links a[href="#student-life"],
-body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
-body:has(#faq:target) .nav-links a[href="#faq"]{background:rgba(255,255,255,.12);color:#fff}
+body:has(#why-biology:target) .nav-links a[href="#why-biology"],
+body:has(#concept-method:target) .nav-links a[href="#concept-method"],
+body:has(#roadmap:target) .nav-links a[href="#roadmap"],
+body:has(#timetable:target) .nav-links a[href="#timetable"],
+body:has(#plan-90:target) .nav-links a[href="#plan-90"],
+body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{background:rgba(255,255,255,.12);color:#fff}
 .btn-help{border-radius:999px;flex:none}
 
 /* --- 2. Contents Island (expandable, never sticky) --- */
@@ -2673,8 +2668,8 @@ body:has(#faq:target) .nav-links a[href="#faq"]{background:rgba(255,255,255,.12)
 .intro-note{flex:1 1 420px;min-width:0;color:#86868B;font-size:.9rem;line-height:1.7;border-top:1px solid rgba(255,255,255,.10);padding-top:20px}
 .intro-note b{color:#D6D6D6;font-weight:650}
 .intro-ctas{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;padding-top:8px}
-body:has(#introduction:target) .st-default{display:none}
-body:has(#introduction:target) .st-intro{display:inline}
+body:has(#start:target) .st-default{display:none}
+body:has(#start:target) .st-start{display:inline}
 @media (max-width:1020px){
   .intro-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
   .intro-map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 0}
@@ -2737,8 +2732,9 @@ h3[id],article[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
    Note: a CSS-only choice cannot be saved, so it resets to Dark
    on reload; remembering it would need JavaScript/local storage.
    ================================================================== */
-.theme-input{position:fixed;top:6px;left:6px;z-index:90;width:24px;height:24px;
+.theme-input{position:fixed;top:140px;left:2px;z-index:999;width:20px;height:20px;pointer-events:none;
   clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#theme-light{top:112px}
 .cover-top-right{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;
   justify-content:flex-end}
 .theme-toggle{display:inline-flex;align-items:center;gap:2px;flex:none;padding:3px;
@@ -2894,12 +2890,12 @@ html:has(#theme-light:checked) .island-status::before{background:#1D1D1F}
 html:has(#theme-light:checked) .nav-links a{color:#333336}
 html:has(#theme-light:checked) .nav-links a:hover{
   color:#000000;background:rgba(0,0,0,.05)}
-html:has(#theme-light:checked) body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
-html:has(#theme-light:checked) body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
-html:has(#theme-light:checked) body:has(#routine:target) .nav-links a[href="#routine"],
-html:has(#theme-light:checked) body:has(#student-life:target) .nav-links a[href="#student-life"],
-html:has(#theme-light:checked) body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
-html:has(#theme-light:checked) body:has(#faq:target) .nav-links a[href="#faq"]{
+html:has(#theme-light:checked) body:has(#why-biology:target) .nav-links a[href="#why-biology"],
+html:has(#theme-light:checked) body:has(#concept-method:target) .nav-links a[href="#concept-method"],
+html:has(#theme-light:checked) body:has(#roadmap:target) .nav-links a[href="#roadmap"],
+html:has(#theme-light:checked) body:has(#timetable:target) .nav-links a[href="#timetable"],
+html:has(#theme-light:checked) body:has(#plan-90:target) .nav-links a[href="#plan-90"],
+html:has(#theme-light:checked) body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{
   background:rgba(0,0,0,.07);color:#000000;box-shadow:none}
 html:has(#theme-light:checked) .contents-inner{
   background:rgba(251,251,253,.92);border-color:rgba(0,0,0,.10);
@@ -3210,12 +3206,10 @@ html:has(#theme-light:checked) .chip{
 html:has(#theme-light:checked) .chip.free,
 html:has(#theme-light:checked) .chip.official{
   background:transparent;color:#1D1D1F;border-color:rgba(0,0,0,.28)}
-html:has(#theme-light:checked) .emergency-line,
 html:has(#theme-light:checked) .routine-note,
 html:has(#theme-light:checked) .kit-note,
 html:has(#theme-light:checked) .rhythm-note{
   background:rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.10);color:#1D1D1F}
-html:has(#theme-light:checked) .emergency-line a{color:#000000}
 html:has(#theme-light:checked) .bio-links a{
   background:transparent;border-color:rgba(0,0,0,.20);color:#1D1D1F}
 html:has(#theme-light:checked) .bio-links a:hover{
@@ -3411,12 +3405,12 @@ html:has(#theme-light:checked) .about-feedback .warn{color:#333336}
 }
 
 /* ==================================================================
-   NOVA PATH BRIDGE — Section 01 → Section 02 transition.
+   NOVA PATH BRIDGE — Chapter transition transition.
    The two sections each carried full section padding, stacking into
    a tall band of dead space. That padding is reclaimed here and the
    space is given a job: a connector track (01 node, silver line with
    a travelling Nova star, 02 node), one guiding line, and three
-   route chips into Choose Your Path. Total transition height is
+   route chips. Total transition height is
    less than the empty gap it replaces. Pure HTML/CSS, zero JS.
    ================================================================== */
 /* Compact floating route island: it overlaps the seam between the
@@ -3425,8 +3419,8 @@ html:has(#theme-light:checked) .about-feedback .warn{color:#333336}
    of breathing room on desktop, ~12px on mobile. A hairline route
    runs behind it across the full width, continuing the 01→02 track
    beyond the island edges. */
-#quick-answers{padding-bottom:48px}
-#choose-path{padding-top:48px}
+#why-biology{padding-bottom:48px}
+#diagnostic{padding-top:48px}
 .nova-bridge{position:relative;z-index:2;margin:-32px 0;background:transparent}
 .nova-bridge::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;
   background:linear-gradient(90deg,transparent,rgba(255,255,255,.28) 18%,rgba(255,255,255,.28) 82%,transparent)}
@@ -3475,7 +3469,7 @@ html:has(#theme-light:checked) .about-feedback .warn{color:#333336}
 .bridge-chip:hover span{color:#48484A}
 .bridge-chip:focus-visible{outline:2.5px solid #F5F5F7;outline-offset:3px}
 /* The chip for the currently selected path stays lit, so the bridge
-   and the Section 02 selector always agree. Pure CSS via :has(). */
+   and the chapter selector always agree. Pure CSS via :has(). */
 body:has(#path-pcm:checked) .bridge-chip[for=path-pcm],
 body:has(#path-bio:checked) .bridge-chip[for=path-bio],
 body:has(#path-hostel:checked) .bridge-chip[for=path-hostel],
@@ -3486,16 +3480,16 @@ body:has(#path-bio:checked) .bridge-chip[for=path-bio] span,
 body:has(#path-hostel:checked) .bridge-chip[for=path-hostel] span,
 body:has(#path-day:checked) .bridge-chip[for=path-day] span{color:#48484A}
 @media (max-width:920px){
-  #quick-answers{padding-bottom:44px}
-  #choose-path{padding-top:44px}
+  #why-biology{padding-bottom:44px}
+  #diagnostic{padding-top:44px}
   .nova-bridge{margin:-30px 0}
   .bridge-main{flex-wrap:wrap}
   .bridge-copy{flex:1 1 100%}
   .bridge-chips{flex-wrap:wrap;justify-content:flex-start}
 }
 @media (max-width:680px){
-  #quick-answers{padding-bottom:40px}
-  #choose-path{padding-top:40px}
+  #why-biology{padding-bottom:40px}
+  #diagnostic{padding-top:40px}
   .nova-bridge{margin:-28px 0}
   .nova-bridge-inner{border-radius:22px;padding:14px 16px}
   .bridge-track{gap:10px}
@@ -3592,7 +3586,7 @@ html:has(#theme-light:checked) .prepared-credit{border-top-color:rgba(0,0,0,.10)
 
 /* ===== Cover first-screen fit: compact rhythm + safe help strip =====
    The cover reserves a clear strip at its foot, so the floating
-   Need help / Mentor / Helpline / FAQ island sits in that strip on
+   Need help / Mentor / Support / FAQ island sits in that strip on
    the intro slide instead of covering the feature cards, and the
    back-to-top button shares that strip at the right edge, so
    neither floating control overlaps cover content.
@@ -3680,3 +3674,9 @@ html:has(#theme-light:checked) .prepared-credit{border-top-color:rgba(0,0,0,.10)
   .back-top{right:12px;padding:9px 14px;min-height:44px;
     bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
+
+
+/* Biology Pathway chapter island status + active nav */
+body:has(#start:target) .st-default,body:has(#why-biology:target) .st-default,body:has(#diagnostic:target) .st-default,body:has(#concept-method:target) .st-default,body:has(#roadmap:target) .st-default,body:has(#timetable:target) .st-default,body:has(#plan-90:target) .st-default,body:has(#branch-fit:target) .st-default,body:has(#mentor:target) .st-default,body:has(#resources-faq:target) .st-default,body:has(#readiness:target) .st-default{display:none}
+body:has(#start:target) .st-start,body:has(#why-biology:target) .st-why,body:has(#diagnostic:target) .st-diagnostic,body:has(#concept-method:target) .st-method,body:has(#roadmap:target) .st-roadmap,body:has(#timetable:target) .st-timetable,body:has(#plan-90:target) .st-plan,body:has(#branch-fit:target) .st-branch,body:has(#mentor:target) .st-mentor,body:has(#resources-faq:target) .st-resources,body:has(#readiness:target) .st-readiness{display:inline}
+body:has(#why-biology:target) .nav-links a[href="#why-biology"],body:has(#diagnostic:target) .nav-links a[href="#diagnostic"],body:has(#concept-method:target) .nav-links a[href="#concept-method"],body:has(#roadmap:target) .nav-links a[href="#roadmap"],body:has(#timetable:target) .nav-links a[href="#timetable"],body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{background:rgba(255,255,255,.12);color:var(--ink)}
