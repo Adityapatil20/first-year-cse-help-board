@@ -4045,3 +4045,114 @@ html:has(#theme-light:checked) .prepared-credit{border-top-color:rgba(0,0,0,.10)
   body{background:#FFFFFF}
   .bio-card,.diag-card,.concept-step,.resource-list article,details.faq,details.more,.table-card{box-shadow:none}
 }
+
+
+/* ===== Systematic flow (Apple-India-inspired order, original design) =====
+   1 slim top nav · 2 Contents strip · 3 empty hero, one headline ·
+   4 four sections, each: label, heading, short intro, neat cards/table,
+   one next link. No floating elements. Black+grey royal premium kept. */
+:root{--header-h:56px;--radius:18px;--radius-sm:14px}
+html{scroll-padding-top:calc(var(--header-h) + 16px);scroll-padding-bottom:24px}
+body{font-size:16px;line-height:1.65}
+.wrap{max-width:1024px;padding:0 24px}
+
+/* Slim top nav: full-width black glass bar, hairline below */
+.site-header{position:sticky;top:0;z-index:60;padding:0;background:rgba(0,0,0,.82);
+  backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.10);animation:none}
+.nav{max-width:1024px;margin:0 auto;min-height:56px;padding:0 24px;gap:8px 28px;flex-wrap:nowrap;
+  background:none;border:0;border-radius:0;box-shadow:none}
+.brand{gap:9px;padding:6px 0}
+.brand-mark{width:30px;height:30px}
+.brand-name{font-size:1.02rem;font-weight:650}
+.brand-sub{display:none}
+.nav-links{gap:2px;margin-left:auto}
+.nav-links a{font-size:.86rem;font-weight:500;color:#D6D6D6;padding:7px 11px;min-height:36px}
+.theme-toggle{padding:2px}
+.theme-toggle-header label{padding:5px 10px;font-size:.8rem;min-height:30px}
+
+/* Contents strip: one quiet row directly under nav */
+.contents-bar{position:static;padding:0;background:#0A0A0C;border-bottom:1px solid rgba(255,255,255,.09);animation:none}
+.contents-inner{max-width:1024px;margin:0 auto;padding:6px 24px;background:none;border:0;border-radius:0;box-shadow:none;
+  display:flex;align-items:center;gap:14px}
+.contents-label{font-size:.72rem;letter-spacing:.09em;color:#86868B}
+.contents-links{gap:2px}
+.contents-links a{font-size:.84rem;font-weight:500;padding:6px 10px;min-height:34px}
+.contents-links a b{font-size:.76rem}
+
+/* Hero: empty wallpaper space, one headline, one line, one link */
+.cover{min-height:calc(100svh - 56px - 47px);padding-bottom:0;display:flex;flex-direction:column}
+.cover-inner{flex:1;display:flex;align-items:center;justify-content:center}
+.cover-center{padding:64px 24px;text-align:center}
+.cover h1{font-size:clamp(3rem,7vw,5.25rem)}
+.cover-meaning{margin-top:22px;font-size:.98rem}
+.cover-sub{margin-top:10px;font-size:1.05rem}
+.hero-next{margin-top:26px}
+.hero-next a,.next-link a{color:#F5F5F7;font-weight:600;font-size:.98rem;text-decoration:none}
+.hero-next a:hover,.next-link a:hover{text-decoration:underline;text-underline-offset:4px}
+.cover-scroll{padding:0 20px 26px}
+.next-link{margin-top:44px;text-align:center}
+.help-island,.back-top{display:none !important}
+
+/* Sections: one story block each, consistent rhythm */
+.section{padding:96px 0}
+.section-head{max-width:760px;margin:0 auto 52px;text-align:center}
+.section-tag{margin-bottom:20px}
+.section-head h2{font-size:clamp(2rem,4.2vw,3rem);margin:0 auto 16px}
+.section-head>p{font-size:1.05rem;max-width:62ch;margin-left:auto;margin-right:auto}
+.team-note{margin-top:16px}
+.quick-links{justify-content:center;margin-top:28px}
+.bio-subhead{font-size:1.5rem;margin:64px 0 8px;text-align:center}
+.bio-sub{max-width:680px;margin:0 auto 28px;text-align:center}
+.bio-grid2,.bio-grid3,.diag-grid,.concept-grid,.resource-list{gap:16px}
+.bio-card,.diag-card,.concept-step,.resource-list article{padding:28px;border-radius:18px;
+  background:#141416;box-shadow:none}
+.bio-card:hover,.diag-card:hover,.concept-step:hover,.resource-list article:hover{transform:none;box-shadow:none}
+.diag-grid{grid-template-columns:1fr 1fr}
+.concept-grid{grid-template-columns:repeat(3,1fr);margin:0}
+.table-card{border-radius:18px;box-shadow:none;background:#141416}
+.reality th,.reality td{padding:18px 24px}
+.roadmap-note{margin-top:20px;border-radius:14px;padding:16px 20px}
+details.faq,details.more{border-radius:18px;box-shadow:none;background:#141416}
+details.more{margin:20px 0 0}
+.resource-list{margin-top:0}
+
+/* Footer: quiet, systematic */
+.footer-grid{padding:64px 0 44px;gap:44px}
+.about-feedback{padding-bottom:44px;gap:16px}
+.about-feedback>div{border-radius:18px}
+.prepared-credit{padding:22px 0 30px}
+
+/* Light mode follows the same system */
+html:has(#theme-light:checked) .site-header{background:rgba(251,251,253,.85);border-bottom-color:rgba(0,0,0,.08)}
+html:has(#theme-light:checked) .nav{background:none;border:0;box-shadow:none}
+html:has(#theme-light:checked) .contents-bar{background:#F5F5F7;border-bottom-color:rgba(0,0,0,.07)}
+html:has(#theme-light:checked) .contents-inner{background:none;border:0;box-shadow:none}
+html:has(#theme-light:checked) .hero-next a,html:has(#theme-light:checked) .next-link a{color:#1D1D1F}
+html:has(#theme-light:checked) :is(.bio-card,.diag-card,.concept-step,.resource-list article,.table-card,details.faq,details.more){
+  background:#FFFFFF;box-shadow:none}
+
+@media (max-width:860px){.concept-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){
+  :root{--header-h:100px}
+  .wrap{padding:0 20px}
+  .nav{flex-wrap:wrap;padding:8px 20px 6px;gap:2px 12px;min-height:0}
+  .brand{order:1;margin-right:auto}
+  .theme-toggle-header{order:2;margin-left:0}
+  .nav-links{order:3;flex:1 1 100%;width:100%;justify-content:space-between;margin-left:0}
+  .nav-links a{padding:6px 4px;font-size:.84rem;min-height:34px}
+  .contents-bar{padding:0}
+  .contents-inner{padding:6px 20px;border-radius:0;flex-wrap:wrap}
+  .contents-inner:has(#contents-toggle:checked){border-radius:0}
+  .cover{min-height:calc(100svh - 100px - 54px)}
+  .cover-center{padding:48px 20px}
+  .cover h1{font-size:2.7rem}
+  .section{padding:64px 0}
+  .section-head{margin-bottom:40px}
+  .bio-subhead{margin-top:48px;font-size:1.35rem}
+  .diag-grid,.concept-grid,.bio-grid2,.bio-grid3,.resource-list{grid-template-columns:1fr}
+  .bio-card,.diag-card,.concept-step,.resource-list article{padding:24px}
+  .quick-links a{flex:1 1 42%}
+  .next-link{margin-top:36px}
+}
+@media (prefers-reduced-motion:reduce){.cover-scroll{animation:none !important}}
