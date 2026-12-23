@@ -1,4 +1,4 @@
-# Via Nova — Biology Pathway to Engineering
+# Via Nova — From cells to circuits.
 
 A pure HTML/CSS website for PCB/PCMB students entering first-year B.E./B.Tech, condensed into 4 sections.
 

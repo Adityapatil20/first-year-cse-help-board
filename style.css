@@ -3677,7 +3677,7 @@ html:has(#theme-light:checked) .prepared-credit{border-top-color:rgba(0,0,0,.10)
 }
 
 
-/* Biology Pathway chapter island status + active nav */
+/* Cells to Circuits chapter island status + active nav */
 body:has(#start:target) .st-default,body:has(#why-biology:target) .st-default,body:has(#diagnostic:target) .st-default,body:has(#concept-method:target) .st-default,body:has(#roadmap:target) .st-default,body:has(#timetable:target) .st-default,body:has(#plan-90:target) .st-default,body:has(#branch-fit:target) .st-default,body:has(#mentor:target) .st-default,body:has(#resources-faq:target) .st-default,body:has(#readiness:target) .st-default{display:none}
 body:has(#start:target) .st-start,body:has(#why-biology:target) .st-why,body:has(#diagnostic:target) .st-diagnostic,body:has(#concept-method:target) .st-method,body:has(#roadmap:target) .st-roadmap,body:has(#timetable:target) .st-timetable,body:has(#plan-90:target) .st-plan,body:has(#branch-fit:target) .st-branch,body:has(#mentor:target) .st-mentor,body:has(#resources-faq:target) .st-resources,body:has(#readiness:target) .st-readiness{display:inline}
 body:has(#why-biology:target) .nav-links a[href="#why-biology"],body:has(#diagnostic:target) .nav-links a[href="#diagnostic"],body:has(#concept-method:target) .nav-links a[href="#concept-method"],body:has(#roadmap:target) .nav-links a[href="#roadmap"],body:has(#timetable:target) .nav-links a[href="#timetable"],body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{background:rgba(255,255,255,.12);color:var(--ink)}
@@ -3733,7 +3733,7 @@ section[id],details[id],div[id],h3[id],article[id],main[id]{scroll-margin-top:0}
 }
 @media (max-width:680px){
   /* Compact three-row top island, no wasted row:
-     1) Via Nova + Biology Pathway   2) Why Test Method Roadmap
+     1) Via Nova + Cells to Circuits   2) Why Test Method Roadmap
      Week FAQ   3) Get Help + Dark/Light. */
   :root{--header-h:150px}
   .nav{gap:4px 8px;padding:10px 12px}
