@@ -70,3 +70,6 @@ heading visible.
 - Introduction: professional About Via Nova section after the hero explaining audience, problem, contents and five-minute use.
 - Opening quick-help buttons: Low attendance, Failed a test, Weak in coding, Hostel problems. Attendance zones use T as college threshold.
 - Theme mode: Dark/Light toggle in pure HTML/CSS, default Dark; choice resets on reload.
+- Biology Background Pathway includes a concept-learning method and study roadmap.
+
+Prepared by Aditya Patil & his team
