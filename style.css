@@ -3680,3 +3680,29 @@ html:has(#theme-light:checked) .prepared-credit{border-top-color:rgba(0,0,0,.10)
 body:has(#start:target) .st-default,body:has(#why-biology:target) .st-default,body:has(#diagnostic:target) .st-default,body:has(#concept-method:target) .st-default,body:has(#roadmap:target) .st-default,body:has(#timetable:target) .st-default,body:has(#plan-90:target) .st-default,body:has(#branch-fit:target) .st-default,body:has(#mentor:target) .st-default,body:has(#resources-faq:target) .st-default,body:has(#readiness:target) .st-default{display:none}
 body:has(#start:target) .st-start,body:has(#why-biology:target) .st-why,body:has(#diagnostic:target) .st-diagnostic,body:has(#concept-method:target) .st-method,body:has(#roadmap:target) .st-roadmap,body:has(#timetable:target) .st-timetable,body:has(#plan-90:target) .st-plan,body:has(#branch-fit:target) .st-branch,body:has(#mentor:target) .st-mentor,body:has(#resources-faq:target) .st-resources,body:has(#readiness:target) .st-readiness{display:inline}
 body:has(#why-biology:target) .nav-links a[href="#why-biology"],body:has(#diagnostic:target) .nav-links a[href="#diagnostic"],body:has(#concept-method:target) .nav-links a[href="#concept-method"],body:has(#roadmap:target) .nav-links a[href="#roadmap"],body:has(#timetable:target) .nav-links a[href="#timetable"],body:has(#resources-faq:target) .nav-links a[href="#resources-faq"]{background:rgba(255,255,255,.12);color:var(--ink)}
+
+/* ===== Empty cover: title only, space reserved for wallpaper =====
+   The cover buttons, quick-problem routes and feature cards moved
+   to the Start section / Contents island. What remains is the
+   brand + Dark/Light row, the title, its meaning, one audience
+   line and the scroll hint, centred in a full-height clean field
+   so a future wallpaper / photo can sit behind it. No photo yet. */
+.cover-center{justify-content:center;padding:48px 0 72px}
+.cover h1{font-size:clamp(3.2rem,7.5vw,5.6rem);margin-top:0}
+.cover-meaning{margin-top:26px}
+.cover-sub{margin-top:14px;font-size:1.02rem}
+.cover-scroll{padding-bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+/* Quick-problem routes, now in the Start section */
+.start-problems{margin:34px auto 0;width:100%;text-align:center}
+.start-problems .cover-problems-label{color:var(--muted)}
+@media (max-width:680px){
+  .cover-center{padding:32px 0 64px}
+  .cover h1{font-size:2.75rem;line-height:1.08}
+  .cover-meaning{margin-top:20px}
+  .cover-sub{font-size:.98rem;max-width:26em}
+  .cover-scroll{display:block}
+  .start-problems{margin-top:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  .cover h1,.cover-meaning,.cover-sub{animation:none !important}
+}
