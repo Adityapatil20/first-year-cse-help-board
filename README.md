@@ -1,7 +1,7 @@
 # Via Nova — First-Year Transition and Student Support Guide
 
 **Via Nova** is Latin for "new way." Tagline: *A new way into engineering.*
-Logo: **Nova Compass** — an off-white four-point nova/compass star with a teal V
+Logo: **Nova Compass** — an off-white four-point nova/compass star with a silver V
 inside a near-black rounded square.
 
 **Live website:** https://adityapatil20.github.io/first-year-cse-help-board/
@@ -66,3 +66,4 @@ grid and tapping a section (for example 06 Routine) lands with that section's
 heading visible.
 - Theme: Black + Silver White minimal premium (pure black background, silver borders/accents, white buttons).
 - Design polish: Apple-style minimal spacing and typography in pure HTML/CSS, keeping Via Nova identity.
+- Dynamic Island system: top floating island nav with section readout, expandable Contents island, bottom Help island and animated cover island badge, pure CSS.
