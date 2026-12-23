@@ -67,3 +67,4 @@ heading visible.
 - Theme: Black + Silver White minimal premium (pure black background, silver borders/accents, white buttons).
 - Design polish: Apple-style minimal spacing and typography in pure HTML/CSS, keeping Via Nova identity.
 - Dynamic Island system: top floating island nav with section readout, expandable Contents island, bottom Help island and animated cover island badge, pure CSS.
+- Introduction: professional About Via Nova section after the hero explaining audience, problem, contents and five-minute use.

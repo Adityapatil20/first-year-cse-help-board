@@ -2641,8 +2641,64 @@ body:has(#faq:target) .nav-links a[href="#faq"]{background:rgba(255,255,255,.12)
 @media (prefers-reduced-motion:reduce){
   .cover-badge,.cover-badge .badge-star,.island-status::before{animation:none !important}
 }
+/* ===== Introduction / About Via Nova (unnumbered) ===== */
+.intro-section{padding:80px 0 104px;border-top:1px solid rgba(255,255,255,.08)}
+.intro-head{max-width:880px}
+.intro-head h2{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.intro-lede{margin-top:22px;font-size:1.16rem;line-height:1.68;color:#C7C7CC;max-width:46em}
+.intro-lede b{color:#F5F5F7;font-weight:650}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;margin-top:44px;max-width:980px}
+.intro-grid p{font-size:1rem;line-height:1.78;color:#A8A8A8}
+.intro-grid p b{color:#F5F5F7;font-weight:650}
+.intro-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.intro-tile{background:#111;border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:28px;min-width:0;
+  animation:cardIn .85s cubic-bezier(.22,.8,.3,1) backwards}
+.intro-tile:nth-child(2){animation-delay:.1s}.intro-tile:nth-child(3){animation-delay:.2s}.intro-tile:nth-child(4){animation-delay:.3s}
+.intro-tile .tile-k{color:#86868B;font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.intro-tile h3{font-size:1.16rem;font-weight:650;letter-spacing:-.01em;margin:10px 0 12px}
+.intro-tile p,.intro-tile li{font-size:.94rem;line-height:1.68;color:#A8A8A8}
+.intro-tile p b,.intro-tile li b{color:#F5F5F7;font-weight:650}
+.intro-tile ul,.intro-tile ol{margin:0;padding-left:19px}
+.intro-tile li{margin-bottom:8px}
+.intro-tile li::marker{color:#D6D6D6}
+.intro-map{margin-top:16px;border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:30px 32px;background:#0A0A0A}
+.intro-map h3{font-size:1.2rem;font-weight:650;letter-spacing:-.01em;margin-bottom:6px}
+.intro-map>p{color:#A8A8A8;font-size:.96rem;line-height:1.68;max-width:62em}
+.intro-map-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:24px}
+.intro-map-grid div{padding:4px 22px 4px 0;min-width:0}
+.intro-map-grid div+div{border-left:1px solid rgba(255,255,255,.09);padding-left:22px}
+.intro-map-grid b{display:block;color:#F5F5F7;font-size:.95rem;font-weight:650;margin-bottom:7px}
+.intro-map-grid span{display:block;color:#A8A8A8;font-size:.9rem;line-height:1.65}
+.intro-foot{display:flex;align-items:flex-start;gap:28px;flex-wrap:wrap;margin-top:36px}
+.intro-note{flex:1 1 420px;min-width:0;color:#86868B;font-size:.9rem;line-height:1.7;border-top:1px solid rgba(255,255,255,.10);padding-top:20px}
+.intro-note b{color:#D6D6D6;font-weight:650}
+.intro-ctas{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;padding-top:8px}
+body:has(#introduction:target) .st-default{display:none}
+body:has(#introduction:target) .st-intro{display:inline}
+@media (max-width:1020px){
+  .intro-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .intro-map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 0}
+  .intro-map-grid div:nth-child(3){border-left:0;padding-left:0}
+}
+@media (max-width:680px){
+  .intro-section{padding:56px 0 72px}
+  .intro-head h2{font-size:2.15rem}
+  .intro-lede{font-size:1.05rem}
+  .intro-grid{grid-template-columns:minmax(0,1fr);gap:18px;margin-top:32px}
+  .intro-tiles{grid-template-columns:minmax(0,1fr);margin-top:40px}
+  .intro-tile{padding:24px}
+  .intro-map{padding:24px}
+  .intro-map-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .intro-map-grid div{padding:0}
+  .intro-map-grid div+div{border-left:0;border-top:1px solid rgba(255,255,255,.09);padding:18px 0 0}
+  .intro-ctas{width:100%}
+  .intro-ctas .btn-primary{flex:1 1 100%;min-height:52px}
+}
+@media (prefers-reduced-motion:reduce){.intro-tile{animation:none}}
 @media print{
   .help-island{display:none}
+  .intro-tile,.intro-map{background:#fff;border-color:#ccc}
+  .intro-lede,.intro-grid p,.intro-tile p,.intro-tile li,.intro-map>p,.intro-map-grid span,.intro-note{color:#333}
   .site-header{position:static;padding:0}
   .nav{box-shadow:none}
   .site-footer{padding-bottom:0}
