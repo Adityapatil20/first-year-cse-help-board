@@ -3589,3 +3589,94 @@ html:has(#theme-light:checked) .prepared-credit{border-top-color:rgba(0,0,0,.10)
   .roadmap-note{padding:16px 18px}
 }
 @media (prefers-reduced-motion:reduce){.concept-step{animation:none !important}}
+
+/* ===== Cover first-screen fit: compact rhythm + safe help strip =====
+   The cover reserves a clear strip at its foot, so the floating
+   Need help / Mentor / Helpline / FAQ island sits in that strip on
+   the intro slide instead of covering the feature cards, and the
+   back-to-top button shares that strip at the right edge, so
+   neither floating control overlaps cover content.
+   Pure CSS, zero JavaScript. */
+.cover{padding-bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.cover-top{padding:16px 0 2px}
+.cover-brand .brand-mark{width:42px;height:42px}
+.cover-center{padding:18px 0 6px}
+.cover-badge{padding:9px 20px;font-size:.9rem}
+.cover h1{font-size:clamp(2.7rem,6.2vw,4.5rem);line-height:1.05;margin-top:18px}
+.cover-meaning{margin-top:16px}
+.cover-sub{margin-top:10px;max-width:50em;font-size:1.06rem;line-height:1.62}
+.cover-ctas{margin-top:24px}
+.cover-btn{min-height:52px;padding:13px 30px}
+.cover-problems{margin-top:24px}
+.cover-problems-label{margin-bottom:10px}
+.cover-problem-btn{min-height:48px;padding:11px 14px}
+.cover-cards{margin-top:24px;width:min(980px,100%)}
+.cover-card{padding:16px 16px 15px}
+.cover-card-icon{width:36px;height:36px;margin-bottom:8px}
+.cover-card strong{font-size:.98rem}
+.cover-card span{font-size:.85rem;line-height:1.5;margin-top:4px}
+.cover-scroll{padding:14px 20px 0}
+/* Back-to-top shares the reserved bottom strip with the help
+   island (help centred, Top at the right edge) instead of floating
+   above it over the feature cards. */
+.back-top{bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+/* Shorter laptop / split-screen heights: tighten further so the
+   headline, quick-help buttons and feature cards all fit above
+   the help island on the first screen. */
+@media (min-width:681px) and (max-height:900px){
+  .cover{padding-bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .cover-top{padding-top:12px}
+  .cover-center{padding:12px 0 4px}
+  .cover h1{font-size:clamp(2.6rem,5.6vw,4.05rem);margin-top:14px}
+  .cover-meaning{margin-top:13px}
+  .cover-ctas{margin-top:20px}
+  .cover-problems{margin-top:20px}
+  .cover-cards{margin-top:20px}
+  .cover-scroll{padding-top:10px}
+}
+@media (min-width:681px) and (max-height:780px){
+  .cover-badge{padding:8px 18px;font-size:.86rem}
+  .cover h1{font-size:3.45rem;margin-top:12px}
+  .cover-meaning{margin-top:11px;font-size:.94rem}
+  .cover-sub{font-size:1rem;line-height:1.58}
+  .cover-ctas{margin-top:17px}
+  .cover-btn{min-height:50px;padding:12px 28px}
+  .cover-problems{margin-top:17px}
+  .cover-problem-btn{min-height:46px}
+  .cover-cards{margin-top:17px}
+  .cover-card{padding:13px 14px 12px}
+  .cover-card-icon{width:32px;height:32px;margin-bottom:6px}
+}
+@media (max-width:680px){
+  .cover{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .cover-top{padding:10px 0 0}
+  .cover-brand .brand-mark{width:36px;height:36px}
+  .cover-center{padding:10px 0 4px}
+  .cover-badge{font-size:.78rem;padding:6px 12px}
+  .cover h1{font-size:2.05rem;margin-top:10px}
+  .cover-meaning{margin-top:10px;font-size:.9rem}
+  .cover-sub{font-size:.92rem;line-height:1.5;margin-top:6px}
+  /* Enter + Choose share one row on phones instead of stacking,
+     which frees a full button height on the first screen. */
+  .cover-ctas{margin-top:14px;gap:9px;width:100%;flex-direction:row;flex-wrap:nowrap}
+  .cover-btn{flex:1 1 0;width:auto;min-width:0;min-height:50px;padding:12px 8px;
+    font-size:.9rem;white-space:nowrap}
+  .cover-btn-ghost{padding:12px 8px}
+  .cover-problems{margin-top:14px}
+  .cover-problems-label{margin-bottom:7px;font-size:.84rem}
+  .cover-problem-btn{min-height:44px;padding:9px 10px}
+  .cover-cards{margin-top:14px;gap:8px}
+  .cover-card{padding:10px;border-radius:15px}
+  .cover-card-icon{width:26px;height:26px;margin-bottom:4px}
+  .cover-card-icon svg{width:16px;height:16px}
+  .cover-card strong{font-size:.84rem;line-height:1.28}
+  .cover-card span{font-size:.74rem;line-height:1.42;margin-top:3px}
+  /* Help island moves to the left of the reserved strip and Top
+     to the right, on one baseline, clear of all cover content. */
+  .help-island{left:12px;transform:none;
+    bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .help-island .help-label{display:none}
+  .help-island a{padding:8px 11px;font-size:.85rem;min-height:38px}
+  .back-top{right:12px;padding:9px 14px;min-height:44px;
+    bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
