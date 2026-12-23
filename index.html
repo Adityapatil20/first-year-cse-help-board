@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
 <meta name="description" content="Via Nova — Latin for ‘the new road’ — an independent, structured transition guide for first-year B.E./B.Tech students in Karnataka: personalised student paths, a biology-background pathway, branch explorer, coding roadmap, semester survival kit, campus essentials, resources and support templates.">
 <meta property="og:title" content="Via Nova — First-Year Transition and Student Support Guide">
 <meta property="og:description" content="Via Nova. A new way into engineering — a structured transition guide for first-year B.E./B.Tech students in Karnataka.">
@@ -15,6 +15,13 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
+<!-- Theme mode: pure CSS radio toggle, zero JavaScript.
+     Dark (Black + Silver) is the default; Light is selected with
+     the Dark/Light segmented control on the cover and in the header.
+     The choice applies for this visit and resets on reload, because
+     saving a preference would need JavaScript/local storage. -->
+<input class="theme-input" type="radio" name="theme-mode" id="theme-dark" checked aria-label="Dark theme">
+<input class="theme-input" type="radio" name="theme-mode" id="theme-light" aria-label="Light theme">
 
 <!-- ================= COVER PAGE ================= -->
 <section class="cover" id="cover" aria-labelledby="cover-h">
@@ -32,7 +39,13 @@
           <span class="cover-brand-sub">A new way into engineering.</span>
         </span>
       </a>
-      <span class="cover-top-note">First-year guide · VTU / Karnataka</span>
+      <span class="cover-top-right">
+        <span class="cover-top-note">First-year guide · VTU / Karnataka</span>
+        <span class="theme-toggle theme-toggle-cover" role="group" aria-label="Theme mode">
+          <label for="theme-dark"><span aria-hidden="true">☾</span><span class="theme-word">Dark</span></label>
+          <label for="theme-light"><span aria-hidden="true">☀</span><span class="theme-word">Light</span></label>
+        </span>
+      </span>
     </div>
     <div class="cover-center">
       <span class="cover-badge"><span class="badge-star" aria-hidden="true">✦</span> Via Nova · A new way into engineering</span>
@@ -112,6 +125,10 @@
       <a href="#survival-kit" aria-label="Semester Survival Kit"><span class="u-long">Survival Kit</span><span class="u-short" aria-hidden="true">Survival</span></a>
       <a href="#faq">FAQ</a>
     </div>
+    <span class="theme-toggle theme-toggle-header" role="group" aria-label="Theme mode">
+      <label for="theme-dark"><span aria-hidden="true">☾</span><span class="theme-word">Dark</span></label>
+      <label for="theme-light"><span aria-hidden="true">☀</span><span class="theme-word">Light</span></label>
+    </span>
     <a class="btn btn-help" href="#support">Get Help</a>
   </nav>
 </header>

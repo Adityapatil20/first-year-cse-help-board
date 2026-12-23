@@ -2723,3 +2723,689 @@ h3[id],article[id]{scroll-margin-top:calc(var(--header-h) + 14px)}
   .cover-cards{margin-top:28px}
 }
 @media print{.cover-problems{display:none}}
+
+/* ==================================================================
+   THEME MODE — Dark / Light option, pure HTML/CSS, zero JavaScript.
+   Two radio inputs (#theme-dark checked by default, #theme-light)
+   sit at the top of <body>; segmented Dark/Light labels on the
+   cover and in the top Dynamic Island header switch them, and
+   html:has(#theme-light:checked) restyles the whole site.
+   Default stays the current Black + Silver dark design, untouched.
+   Light mode is the same Apple-style system inverted: premium
+   off-white background, near-black text, silver hairlines, white
+   cards, black primary buttons with white text.
+   Note: a CSS-only choice cannot be saved, so it resets to Dark
+   on reload; remembering it would need JavaScript/local storage.
+   ================================================================== */
+.theme-input{position:fixed;top:6px;left:6px;z-index:90;width:24px;height:24px;
+  clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.cover-top-right{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;
+  justify-content:flex-end}
+.theme-toggle{display:inline-flex;align-items:center;gap:2px;flex:none;padding:3px;
+  border-radius:999px;border:1px solid var(--border-strong);background:var(--silver-soft)}
+.theme-toggle label{display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:34px;padding:6px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;
+  font-size:.86rem;font-weight:600;color:var(--muted);line-height:1;
+  transition:background .15s ease,color .15s ease}
+.theme-toggle label:hover{color:var(--ink)}
+.theme-toggle-header label{padding:6px 11px;font-size:.84rem}
+/* Room for the toggle inside the top island: slightly wider pill and
+   tighter spacing so brand, readout, nav, toggle and Get Help all
+   stay on one row on desktop. */
+@media (min-width:981px){
+  .nav{max-width:1140px;gap:6px 8px}
+  .nav-links a{padding:7px 9px}
+  .theme-toggle-header label{padding:6px 10px}
+}
+html:has(#theme-dark:checked) .theme-toggle label[for=theme-dark]{
+  background:#F5F5F7;color:#000}
+html:has(#theme-light:checked) .theme-toggle label[for=theme-light]{
+  background:#1D1D1F;color:#FFFFFF}
+html:has(#theme-dark:focus-visible) .theme-toggle label[for=theme-dark],
+html:has(#theme-light:focus-visible) .theme-toggle label[for=theme-light]{
+  outline:2.5px solid var(--accent-ink);outline-offset:2px}
+@media (max-width:680px){
+  .cover-top{flex-wrap:wrap;row-gap:12px;padding-top:14px}
+  .cover-brand{gap:10px}
+  /* Tagline repeats in the cover badge; hiding it on phones lets
+     brand and Dark/Light toggle share the top row. */
+  .cover-brand-sub{display:none}
+  .cover-brand .brand-mark{width:36px;height:36px}
+  .cover-top-right{margin-left:auto}
+  .theme-toggle-cover label{padding:6px 9px;font-size:.82rem;min-height:36px;gap:5px}
+  /* Compact cover rhythm on phones so the toggle row never pushes
+     the four quick-problem buttons under the Help island or the
+     back-to-top button: all four stay fully visible and tappable. */
+  .cover-center{padding:20px 0 32px}
+  .cover h1{margin-top:12px}
+  .cover-meaning{margin-top:14px}
+  .cover-sub{margin-top:10px}
+  .cover-ctas{margin-top:20px}
+  .cover-problems{margin-top:18px}
+  /* Header island: compact Dark/Light toggle sharing the nav-links
+     row, so the sticky header keeps its height and nothing is
+     covered. Text labels stay visible; icons give way on phones. */
+  .nav-links{order:3;flex:1 1 auto;width:auto;min-width:0}
+  .nav-links a{padding:6px 2px;font-size:.78rem}
+  .theme-toggle-header{order:3}
+  .theme-toggle-header label{padding:6px 8px;min-height:36px;font-size:.78rem;gap:0}
+  .theme-toggle-header label span[aria-hidden]{display:none}
+}
+@media (max-width:400px){
+  .nav-links a{font-size:.72rem}
+  .theme-toggle-header label{padding:5px 6px;font-size:.72rem}
+}
+@media print{.theme-toggle,.theme-input{display:none}}
+
+/* ---------- Light mode palette ---------- */
+html:has(#theme-light:checked){
+  color-scheme:light;
+  --bg:#FBFBFD; --bg-alt:#F5F5F7; --surface:#FFFFFF;
+  --border:rgba(0,0,0,.09); --border-strong:rgba(0,0,0,.24);
+  --ink:#1D1D1F; --body:#333336; --muted:#6E6E73;
+  --accent:#1D1D1F; --accent-ink:#1D1D1F; --accent-soft:rgba(0,0,0,.06);
+  --silver-soft:rgba(0,0,0,.05); --silver-ink:#515154;
+  --alert-soft:rgba(0,0,0,.05); --alert-ink:#1D1D1F;
+  --danger-soft:rgba(0,0,0,.06); --danger-ink:#000000;
+  --panel-dark:#FFFFFF;
+  --btn-bg:#1D1D1F; --btn-ink:#FFFFFF;
+  --glow:transparent; --arc:rgba(0,0,0,.18);
+  --grad:linear-gradient(180deg,#3A3A3C,#1D1D1F);
+  --glass:#FFFFFF; --glass-border:rgba(0,0,0,.09);
+  --shadow:0 12px 32px rgba(0,0,0,.08);
+}
+html:has(#theme-light:checked) body{background:#FBFBFD;color:#333336}
+html:has(#theme-light:checked) ::selection{background:#1D1D1F;color:#FFFFFF}
+html:has(#theme-light:checked) a:focus-visible,
+html:has(#theme-light:checked) button:focus-visible,
+html:has(#theme-light:checked) input:focus-visible,
+html:has(#theme-light:checked) select:focus-visible,
+html:has(#theme-light:checked) textarea:focus-visible,
+html:has(#theme-light:checked) summary:focus-visible,
+html:has(#theme-light:checked) label:focus-visible,
+html:has(#theme-light:checked) .cover a:focus-visible,
+html:has(#theme-light:checked) .cover-problem-btn:focus-visible{
+  outline-color:#1D1D1F}
+html:has(#theme-light:checked) .theme-toggle{
+  border-color:rgba(0,0,0,.14);background:rgba(0,0,0,.05)}
+html:has(#theme-light:checked) .theme-toggle label{color:#515154}
+html:has(#theme-light:checked) .theme-toggle label:hover{color:#000000}
+html:has(#theme-light:checked) .theme-toggle label[for=theme-light]{color:#FFFFFF}
+
+/* ---------- Cover (opening screen) ---------- */
+html:has(#theme-light:checked) .cover{background:#FBFBFD;color:#1D1D1F}
+html:has(#theme-light:checked) .cover-brand-name{color:#1D1D1F}
+html:has(#theme-light:checked) .cover-brand-name span{color:#86868B}
+html:has(#theme-light:checked) .cover-brand-sub{color:#6E6E73}
+html:has(#theme-light:checked) .cover-top-note{
+  border-color:rgba(0,0,0,.14);color:#515154}
+html:has(#theme-light:checked) .mark-bg{stroke:rgba(0,0,0,.20)}
+html:has(#theme-light:checked) .cover-star path:first-child{fill:#1D1D1F}
+html:has(#theme-light:checked) .cover-star path:last-child{stroke:#AEAEB2}
+html:has(#theme-light:checked) .cover-badge{
+  background:rgba(255,255,255,.92);border-color:rgba(0,0,0,.12);color:#1D1D1F;
+  box-shadow:0 12px 32px rgba(0,0,0,.10),inset 0 1px 0 rgba(255,255,255,.8)}
+html:has(#theme-light:checked) .cover-badge .badge-star{color:#1D1D1F}
+html:has(#theme-light:checked) .cover h1{color:#1D1D1F}
+html:has(#theme-light:checked) .cover-grad{
+  background:linear-gradient(180deg,#1D1D1F,#6E6E73);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:#515154}
+html:has(#theme-light:checked) .cover-meaning{color:#6E6E73}
+html:has(#theme-light:checked) .cover-meaning b,
+html:has(#theme-light:checked) .cover-meaning .via-word,
+html:has(#theme-light:checked) .cover-meaning .nova-word{color:#1D1D1F}
+html:has(#theme-light:checked) .cover-meaning .meaning-dot{color:#AEAEB2}
+html:has(#theme-light:checked) .cover-sub{color:#6E6E73}
+html:has(#theme-light:checked) .cover-sub b{color:#1D1D1F}
+html:has(#theme-light:checked) .cover-problems-label{color:#6E6E73}
+html:has(#theme-light:checked) .cover-problem-btn{
+  background:#FFFFFF;border-color:rgba(0,0,0,.16);color:#1D1D1F}
+html:has(#theme-light:checked) .cover-problem-btn:hover{
+  background:#F5F5F7;border-color:rgba(0,0,0,.35);color:#000000}
+html:has(#theme-light:checked) .cover-card{
+  background:#FFFFFF;border-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .cover-card:hover{
+  background:#FFFFFF;border-color:rgba(0,0,0,.22)}
+html:has(#theme-light:checked) .cover-card-icon,
+html:has(#theme-light:checked) .cover-card:nth-child(1) .cover-card-icon,
+html:has(#theme-light:checked) .cover-card:nth-child(2) .cover-card-icon,
+html:has(#theme-light:checked) .cover-card:nth-child(3) .cover-card-icon,
+html:has(#theme-light:checked) .cover-card:nth-child(4) .cover-card-icon{
+  color:#333336}
+html:has(#theme-light:checked) .cover-card strong{color:#1D1D1F}
+html:has(#theme-light:checked) .cover-card span{color:#6E6E73}
+html:has(#theme-light:checked) .cover-scroll{color:#86868B}
+
+/* ---------- Utility line, islands, header ---------- */
+html:has(#theme-light:checked) .utility{
+  background:#FBFBFD;border-bottom-color:rgba(0,0,0,.08);color:#6E6E73}
+html:has(#theme-light:checked) .utility a{color:#515154}
+html:has(#theme-light:checked) .utility a:hover{color:#000000}
+html:has(#theme-light:checked) .nav{
+  background:rgba(251,251,253,.88);border-color:rgba(0,0,0,.10);
+  box-shadow:0 12px 36px rgba(0,0,0,.10),inset 0 1px 0 rgba(255,255,255,.8)}
+html:has(#theme-light:checked) .brand-name{color:#1D1D1F}
+html:has(#theme-light:checked) .brand-name span{color:#86868B}
+html:has(#theme-light:checked) .brand-sub{color:#6E6E73}
+html:has(#theme-light:checked) .island-status{
+  background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.08);color:#333336}
+html:has(#theme-light:checked) .island-status::before{background:#1D1D1F}
+html:has(#theme-light:checked) .nav-links a{color:#333336}
+html:has(#theme-light:checked) .nav-links a:hover{
+  color:#000000;background:rgba(0,0,0,.05)}
+html:has(#theme-light:checked) body:has(#biology-pathway:target) .nav-links a[href="#biology-pathway"],
+html:has(#theme-light:checked) body:has(#bridge-course:target) .nav-links a[href="#bridge-course"],
+html:has(#theme-light:checked) body:has(#routine:target) .nav-links a[href="#routine"],
+html:has(#theme-light:checked) body:has(#student-life:target) .nav-links a[href="#student-life"],
+html:has(#theme-light:checked) body:has(#exam-prep:target) .nav-links a[href="#exam-prep"],
+html:has(#theme-light:checked) body:has(#faq:target) .nav-links a[href="#faq"]{
+  background:rgba(0,0,0,.07);color:#000000;box-shadow:none}
+html:has(#theme-light:checked) .contents-inner{
+  background:rgba(251,251,253,.92);border-color:rgba(0,0,0,.10);
+  box-shadow:0 12px 36px rgba(0,0,0,.08),inset 0 1px 0 rgba(255,255,255,.8)}
+html:has(#theme-light:checked) .contents-label{color:#1D1D1F}
+html:has(#theme-light:checked) .contents-links a{color:#515154}
+html:has(#theme-light:checked) .contents-links a b{color:#86868B}
+html:has(#theme-light:checked) .contents-links a:hover{
+  background:rgba(0,0,0,.05);color:#000000}
+html:has(#theme-light:checked) .contents-links a:hover b{color:#333336}
+html:has(#theme-light:checked) .contents-toggle{color:#1D1D1F}
+html:has(#theme-light:checked) .contents-toggle .chev{color:#6E6E73}
+html:has(#theme-light:checked) #contents-toggle{accent-color:#1D1D1F}
+html:has(#theme-light:checked) .help-island{
+  background:rgba(251,251,253,.92);border-color:rgba(0,0,0,.12);
+  box-shadow:0 16px 40px rgba(0,0,0,.14),inset 0 1px 0 rgba(255,255,255,.8)}
+html:has(#theme-light:checked) .help-island .help-label{color:#1D1D1F}
+html:has(#theme-light:checked) .help-island a{color:#333336}
+html:has(#theme-light:checked) .help-island a:hover{
+  background:rgba(0,0,0,.05);color:#000000}
+html:has(#theme-light:checked) .help-island a.help-call{
+  background:#1D1D1F;color:#FFFFFF}
+html:has(#theme-light:checked) .help-island a.help-call:hover{
+  background:#333336;color:#FFFFFF}
+
+/* ---------- Buttons ---------- */
+html:has(#theme-light:checked) .btn-primary,
+html:has(#theme-light:checked) .btn-help,
+html:has(#theme-light:checked) .cover-btn-primary,
+html:has(#theme-light:checked) .bio-banner .bio-go,
+html:has(#theme-light:checked) .aside-cta .btn,
+html:has(#theme-light:checked) .back-top,
+html:has(#theme-light:checked) .skip{
+  background:#1D1D1F;color:#FFFFFF;border:1px solid #1D1D1F;
+  box-shadow:0 8px 24px rgba(0,0,0,.14)}
+html:has(#theme-light:checked) .btn-primary:hover,
+html:has(#theme-light:checked) .btn-help:hover,
+html:has(#theme-light:checked) .cover-btn-primary:hover,
+html:has(#theme-light:checked) .bio-banner:hover .bio-go,
+html:has(#theme-light:checked) .aside-cta .btn:hover,
+html:has(#theme-light:checked) .back-top:hover{
+  background:#333336;color:#FFFFFF;box-shadow:0 10px 28px rgba(0,0,0,.16)}
+html:has(#theme-light:checked) .btn-ghost,
+html:has(#theme-light:checked) .cover-btn-ghost{
+  background:transparent;border-color:transparent;color:#1D1D1F}
+html:has(#theme-light:checked) .btn-ghost::after,
+html:has(#theme-light:checked) .cover-btn-ghost::after{color:#86868B}
+html:has(#theme-light:checked) .btn-ghost:hover,
+html:has(#theme-light:checked) .cover-btn-ghost:hover{
+  background:transparent;border-color:transparent;color:#000000}
+html:has(#theme-light:checked) .btn-reset{
+  background:transparent;color:#515154;border-color:rgba(0,0,0,.20)}
+html:has(#theme-light:checked) .btn-reset:hover{
+  background:rgba(0,0,0,.05);color:#000000}
+html:has(#theme-light:checked) .btn:hover{box-shadow:none}
+html:has(#theme-light:checked) .btn-primary:hover,
+html:has(#theme-light:checked) .btn-help:hover{
+  box-shadow:0 10px 28px rgba(0,0,0,.16)}
+
+/* ---------- Hero and sections ---------- */
+html:has(#theme-light:checked) .hero{background:#FBFBFD}
+html:has(#theme-light:checked) .hero-badge{color:#6E6E73}
+html:has(#theme-light:checked) .hero-badge i{background:#1D1D1F}
+html:has(#theme-light:checked) .hero h2{color:#1D1D1F}
+html:has(#theme-light:checked) .hero h2 em{
+  background:none;-webkit-text-fill-color:#1D1D1F;color:#1D1D1F}
+html:has(#theme-light:checked) .hero-lead{color:#515154}
+html:has(#theme-light:checked) .trust-strip{color:#6E6E73}
+html:has(#theme-light:checked) .trust-strip b{color:#333336}
+html:has(#theme-light:checked) .section{background:#FBFBFD}
+html:has(#theme-light:checked) .section-white{background:#FFFFFF}
+html:has(#theme-light:checked) .section-alt{background:#F5F5F7}
+html:has(#theme-light:checked) .intro-section{border-top-color:rgba(0,0,0,.08)}
+html:has(#theme-light:checked) .section-tag{color:#6E6E73}
+html:has(#theme-light:checked) .section-tag .num{color:#86868B;background:transparent}
+html:has(#theme-light:checked) section:target .section-tag{color:#1D1D1F}
+html:has(#theme-light:checked) .section-head h2,
+html:has(#theme-light:checked) .intro-head h2{color:#1D1D1F}
+html:has(#theme-light:checked) .section-head>p{color:#515154}
+html:has(#theme-light:checked) .tldr,
+html:has(#theme-light:checked) .tldr.silver,
+html:has(#theme-light:checked) .tldr.alert{
+  background:rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.08);color:#333336}
+html:has(#theme-light:checked) .tldr b,
+html:has(#theme-light:checked) .tldr.silver b,
+html:has(#theme-light:checked) .tldr.alert b{color:#6E6E73}
+html:has(#theme-light:checked) .bio-subhead,
+html:has(#theme-light:checked) .free-head h3,
+html:has(#theme-light:checked) .subhead h3{color:#1D1D1F}
+html:has(#theme-light:checked) .bio-sub,
+html:has(#theme-light:checked) .subhead p{color:#6E6E73}
+html:has(#theme-light:checked) .intro-lede{color:#515154}
+html:has(#theme-light:checked) .intro-grid p{color:#515154}
+html:has(#theme-light:checked) .intro-tile{
+  background:#FFFFFF;border-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .intro-tile .tile-k{color:#6E6E73}
+html:has(#theme-light:checked) .intro-tile h3,
+html:has(#theme-light:checked) .intro-map h3{color:#1D1D1F}
+html:has(#theme-light:checked) .intro-tile p,
+html:has(#theme-light:checked) .intro-tile li{color:#515154}
+html:has(#theme-light:checked) .intro-tile li::marker{color:#86868B}
+html:has(#theme-light:checked) .intro-map{
+  background:#F5F5F7;border-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .intro-map>p{color:#515154}
+html:has(#theme-light:checked) .intro-map-grid div+div{
+  border-left-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .intro-map-grid b{color:#1D1D1F}
+html:has(#theme-light:checked) .intro-map-grid span{color:#6E6E73}
+html:has(#theme-light:checked) .intro-note{
+  color:#6E6E73;border-top-color:rgba(0,0,0,.10)}
+html:has(#theme-light:checked) .intro-note b{color:#333336}
+
+/* ---------- Cards and panels ---------- */
+html:has(#theme-light:checked) .quick-card,
+html:has(#theme-light:checked) .module,
+html:has(#theme-light:checked) .help-card,
+html:has(#theme-light:checked) .free-card,
+html:has(#theme-light:checked) .resource,
+html:has(#theme-light:checked) .bio-card,
+html:has(#theme-light:checked) .diag-card,
+html:has(#theme-light:checked) .playbook,
+html:has(#theme-light:checked) .side-card,
+html:has(#theme-light:checked) .routine-card,
+html:has(#theme-light:checked) .table-card,
+html:has(#theme-light:checked) .diagram,
+html:has(#theme-light:checked) .route-diagram,
+html:has(#theme-light:checked) .source-note,
+html:has(#theme-light:checked) details.faq,
+html:has(#theme-light:checked) details.more,
+html:has(#theme-light:checked) .branch-card,
+html:has(#theme-light:checked) .campus-card,
+html:has(#theme-light:checked) .subject-card,
+html:has(#theme-light:checked) .phase-card,
+html:has(#theme-light:checked) .example,
+html:has(#theme-light:checked) .example.cie,
+html:has(#theme-light:checked) .hero-facts div,
+html:has(#theme-light:checked) .rhythm-card,
+html:has(#theme-light:checked) .start-route,
+html:has(#theme-light:checked) .bio-banner,
+html:has(#theme-light:checked) .lab-card,
+html:has(#theme-light:checked) .faq-aside,
+html:has(#theme-light:checked) .path-card,
+html:has(#theme-light:checked) .form-card{
+  background:#FFFFFF;border:1px solid rgba(0,0,0,.09);
+  box-shadow:0 4px 18px rgba(0,0,0,.04);color:#333336}
+@media (hover:hover){
+  html:has(#theme-light:checked) .quick-card:hover,
+  html:has(#theme-light:checked) .module:hover,
+  html:has(#theme-light:checked) .help-card:hover,
+  html:has(#theme-light:checked) .free-card:hover,
+  html:has(#theme-light:checked) .resource:hover,
+  html:has(#theme-light:checked) .bio-card:hover,
+  html:has(#theme-light:checked) .diag-card:hover,
+  html:has(#theme-light:checked) .example:hover,
+  html:has(#theme-light:checked) .playbook:hover,
+  html:has(#theme-light:checked) .side-card:hover,
+  html:has(#theme-light:checked) .branch-card:hover,
+  html:has(#theme-light:checked) .campus-card:hover,
+  html:has(#theme-light:checked) .subject-card:hover,
+  html:has(#theme-light:checked) .phase-card:hover,
+  html:has(#theme-light:checked) .hero-facts>div:hover{
+    border-color:rgba(0,0,0,.20);box-shadow:0 12px 32px rgba(0,0,0,.08)}
+}
+html:has(#theme-light:checked) .quick-card h3,
+html:has(#theme-light:checked) .module h3,
+html:has(#theme-light:checked) .help-card h3,
+html:has(#theme-light:checked) .free-card h4,
+html:has(#theme-light:checked) .bio-card h3,
+html:has(#theme-light:checked) .playbook h3,
+html:has(#theme-light:checked) .side-card h3,
+html:has(#theme-light:checked) .routine-card>h3,
+html:has(#theme-light:checked) .diagram h3,
+html:has(#theme-light:checked) .route-diagram h3,
+html:has(#theme-light:checked) .branch-card h3,
+html:has(#theme-light:checked) .campus-card h3,
+html:has(#theme-light:checked) .subject-card h3,
+html:has(#theme-light:checked) .phase-card h3,
+html:has(#theme-light:checked) .example h3,
+html:has(#theme-light:checked) .rhythm-card h2,
+html:has(#theme-light:checked) .start-route h3,
+html:has(#theme-light:checked) .bio-banner b,
+html:has(#theme-light:checked) .lab-card h3,
+html:has(#theme-light:checked) .faq-aside h3,
+html:has(#theme-light:checked) .path-card h3,
+html:has(#theme-light:checked) .form-card h3,
+html:has(#theme-light:checked) .hero-facts b,
+html:has(#theme-light:checked) .rhythm b,
+html:has(#theme-light:checked) .start-step b{color:#1D1D1F}
+html:has(#theme-light:checked) .quick-card p,
+html:has(#theme-light:checked) .free-card p,
+html:has(#theme-light:checked) .resource p,
+html:has(#theme-light:checked) .playbook>p,
+html:has(#theme-light:checked) .routine-card>p,
+html:has(#theme-light:checked) .diagram figcaption,
+html:has(#theme-light:checked) .route-diagram figcaption,
+html:has(#theme-light:checked) .help-card .pinch,
+html:has(#theme-light:checked) .branch-card p,
+html:has(#theme-light:checked) .campus-card p,
+html:has(#theme-light:checked) .subject-card p,
+html:has(#theme-light:checked) .phase-card p,
+html:has(#theme-light:checked) .hero-facts span,
+html:has(#theme-light:checked) .rhythm span,
+html:has(#theme-light:checked) .rhythm-card .card-sub,
+html:has(#theme-light:checked) .module-ready,
+html:has(#theme-light:checked) .example .verify,
+html:has(#theme-light:checked) .template-tip{color:#6E6E73}
+html:has(#theme-light:checked) .path-card>p{color:#515154}
+html:has(#theme-light:checked) .module li b,
+html:has(#theme-light:checked) .help-card li b,
+html:has(#theme-light:checked) .side-card li b,
+html:has(#theme-light:checked) .bio-card li b,
+html:has(#theme-light:checked) .bio-card p b,
+html:has(#theme-light:checked) .diag-card p b,
+html:has(#theme-light:checked) .source-note b,
+html:has(#theme-light:checked) .faq-body b,
+html:has(#theme-light:checked) .panel-intro b,
+html:has(#theme-light:checked) .path-cols li b,
+html:has(#theme-light:checked) .branch-card li b,
+html:has(#theme-light:checked) .campus-card li b,
+html:has(#theme-light:checked) .campus-card p b,
+html:has(#theme-light:checked) .subject-card p b,
+html:has(#theme-light:checked) .phase-card li b,
+html:has(#theme-light:checked) .example li b,
+html:has(#theme-light:checked) .example p b,
+html:has(#theme-light:checked) .lab-cols li b,
+html:has(#theme-light:checked) .faq-aside li b,
+html:has(#theme-light:checked) .intro-lede b,
+html:has(#theme-light:checked) .intro-grid p b,
+html:has(#theme-light:checked) .intro-tile p b,
+html:has(#theme-light:checked) .intro-tile li b,
+html:has(#theme-light:checked) .countdown span b,
+html:has(#theme-light:checked) .support-points b,
+html:has(#theme-light:checked) .resource-note b,
+html:has(#theme-light:checked) .template-tip b,
+html:has(#theme-light:checked) .rhythm-note b,
+html:has(#theme-light:checked) .kit-note b{color:#1D1D1F}
+html:has(#theme-light:checked) .q-icon,
+html:has(#theme-light:checked) .module-icon,
+html:has(#theme-light:checked) .pt-icon,
+html:has(#theme-light:checked) .branch-icon,
+html:has(#theme-light:checked) .path-bar .p-icon,
+html:has(#theme-light:checked) .quick-card:nth-child(even) .q-icon,
+html:has(#theme-light:checked) .module:nth-child(even) .module-icon,
+html:has(#theme-light:checked) .quick-card:nth-child(3n) .q-icon,
+html:has(#theme-light:checked) .branch-card:nth-child(2) .branch-icon,
+html:has(#theme-light:checked) .campus-card:nth-child(2) .branch-icon,
+html:has(#theme-light:checked) .branch-card:nth-child(3) .branch-icon,
+html:has(#theme-light:checked) .campus-card:nth-child(3) .branch-icon,
+html:has(#theme-light:checked) .branch-card:nth-child(4) .branch-icon,
+html:has(#theme-light:checked) .campus-card:nth-child(4) .branch-icon,
+html:has(#theme-light:checked) .branch-card:nth-child(5) .branch-icon,
+html:has(#theme-light:checked) .campus-card:nth-child(5) .branch-icon,
+html:has(#theme-light:checked) .branch-card:nth-child(6) .branch-icon,
+html:has(#theme-light:checked) .campus-card:nth-child(6) .branch-icon{
+  background:rgba(0,0,0,.05);border:0;color:#333336;box-shadow:none}
+html:has(#theme-light:checked) .status{
+  background:transparent;border:1px solid rgba(0,0,0,.16);color:#515154}
+html:has(#theme-light:checked) .status.urgent,
+html:has(#theme-light:checked) .status.action,
+html:has(#theme-light:checked) .status.guide{
+  background:transparent;color:#1D1D1F;border-color:rgba(0,0,0,.30)}
+html:has(#theme-light:checked) .quick-card .q-link,
+html:has(#theme-light:checked) .free-card .ext,
+html:has(#theme-light:checked) .subject-card .ext,
+html:has(#theme-light:checked) .faq-aside a,
+html:has(#theme-light:checked) .about-feedback a,
+html:has(#theme-light:checked) .resource .big-link{color:#1D1D1F}
+html:has(#theme-light:checked) .resource .big-link:hover{color:#000000}
+html:has(#theme-light:checked) .resource h3{color:#6E6E73}
+html:has(#theme-light:checked) .module li::before{
+  background:#86868B;box-shadow:none}
+html:has(#theme-light:checked) .help-card li::marker,
+html:has(#theme-light:checked) .side-card li::marker,
+html:has(#theme-light:checked) .path-cols li::marker,
+html:has(#theme-light:checked) .branch-card li::marker,
+html:has(#theme-light:checked) .campus-card li::marker,
+html:has(#theme-light:checked) .phase-card li::marker{color:#86868B}
+html:has(#theme-light:checked) .module-week,
+html:has(#theme-light:checked) .plan-day,
+html:has(#theme-light:checked) .diag-card .diag-subject,
+html:has(#theme-light:checked) .branch-code,
+html:has(#theme-light:checked) .free-card .best,
+html:has(#theme-light:checked) .playbook .kicker,
+html:has(#theme-light:checked) .example .kicker,
+html:has(#theme-light:checked) .example.cie .kicker,
+html:has(#theme-light:checked) .myth,
+html:has(#theme-light:checked) .start-step .mins,
+html:has(#theme-light:checked) .phase-when{color:#6E6E73}
+html:has(#theme-light:checked) .fact{
+  color:#1D1D1F;border-top-color:rgba(0,0,0,.10)}
+html:has(#theme-light:checked) .module-task div,
+html:has(#theme-light:checked) .branch-suits div,
+html:has(#theme-light:checked) .free-card .use,
+html:has(#theme-light:checked) .script,
+html:has(#theme-light:checked) .template-text,
+html:has(#theme-light:checked) .phase-proof div{
+  background:#F5F5F7;border:1px solid rgba(0,0,0,.08);color:#333336}
+html:has(#theme-light:checked) .module-task b,
+html:has(#theme-light:checked) .branch-suits b,
+html:has(#theme-light:checked) .free-card .use b,
+html:has(#theme-light:checked) .script b{color:#515154}
+html:has(#theme-light:checked) .template-text b,
+html:has(#theme-light:checked) .phase-proof b{color:#1D1D1F}
+html:has(#theme-light:checked) .example .formula{
+  background:#F5F5F7;border-color:rgba(0,0,0,.08);color:#1D1D1F}
+html:has(#theme-light:checked) .chip{
+  background:transparent;border-color:rgba(0,0,0,.16);color:#515154}
+html:has(#theme-light:checked) .chip.free,
+html:has(#theme-light:checked) .chip.official{
+  background:transparent;color:#1D1D1F;border-color:rgba(0,0,0,.28)}
+html:has(#theme-light:checked) .emergency-line,
+html:has(#theme-light:checked) .routine-note,
+html:has(#theme-light:checked) .kit-note,
+html:has(#theme-light:checked) .rhythm-note{
+  background:rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.10);color:#1D1D1F}
+html:has(#theme-light:checked) .emergency-line a{color:#000000}
+html:has(#theme-light:checked) .bio-links a{
+  background:transparent;border-color:rgba(0,0,0,.20);color:#1D1D1F}
+html:has(#theme-light:checked) .bio-links a:hover{
+  border-color:rgba(0,0,0,.45);color:#000000;box-shadow:none}
+html:has(#theme-light:checked) .source-note .src-label,
+html:has(#theme-light:checked) .src-line{color:#6E6E73}
+html:has(#theme-light:checked) .start-step{
+  background:#F5F5F7;border-color:rgba(0,0,0,.09);color:#333336}
+html:has(#theme-light:checked) .start-step:hover{
+  border-color:rgba(0,0,0,.24);box-shadow:none}
+html:has(#theme-light:checked) .lab-cols h4,
+html:has(#theme-light:checked) .path-cols h4,
+html:has(#theme-light:checked) .help-card h4{
+  color:#6E6E73;border-color:rgba(0,0,0,.10)}
+html:has(#theme-light:checked) .faq-aside li{border-top-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .viva-strip{border-top-color:rgba(0,0,0,.10)}
+html:has(#theme-light:checked) .viva-strip b{color:#1D1D1F}
+html:has(#theme-light:checked) .rhythm li{border-top-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .rhythm .dot{background:#E8E8ED;color:#1D1D1F}
+html:has(#theme-light:checked) .phase-num{
+  background:#1D1D1F;color:#FFFFFF;box-shadow:none}
+html:has(#theme-light:checked) .code-track::before{
+  background:rgba(0,0,0,.14);box-shadow:none}
+html:has(#theme-light:checked) .zone-safe{color:#1D1D1F}
+html:has(#theme-light:checked) .zone-watch{color:#515154}
+html:has(#theme-light:checked) .zone-danger,
+html:has(#theme-light:checked) .zone-critical{color:#000000}
+
+/* ---------- Tables ---------- */
+html:has(#theme-light:checked) .reality thead th{
+  background:transparent;color:#1D1D1F;border-bottom-color:rgba(0,0,0,.16)}
+html:has(#theme-light:checked) .reality thead th small{color:#6E6E73}
+html:has(#theme-light:checked) .routine thead th{
+  background:transparent;color:#6E6E73;
+  border-top-color:rgba(0,0,0,.10);border-bottom-color:rgba(0,0,0,.16)}
+html:has(#theme-light:checked) .reality tbody tr+tr,
+html:has(#theme-light:checked) .routine tbody tr+tr{
+  border-top-color:rgba(0,0,0,.08)}
+html:has(#theme-light:checked) .reality th[scope=row],
+html:has(#theme-light:checked) .routine th[scope=row]{color:#1D1D1F}
+html:has(#theme-light:checked) .reality td.puc,
+html:has(#theme-light:checked) .routine td.why{color:#6E6E73}
+html:has(#theme-light:checked) .reality td.engg b{color:#1D1D1F}
+html:has(#theme-light:checked) .routine .dur{color:#6E6E73}
+html:has(#theme-light:checked) .table-foot{
+  background:rgba(0,0,0,.04);color:#333336;border-top-color:rgba(0,0,0,.08)}
+html:has(#theme-light:checked) .rotation div,
+html:has(#theme-light:checked) .countdown li{border-top-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .rotation b,
+html:has(#theme-light:checked) .countdown>li>b{color:#6E6E73}
+
+/* ---------- Segmented controls and path selector ---------- */
+html:has(#theme-light:checked) .tab-bar,
+html:has(#theme-light:checked) .section-white .tab-bar{
+  background:rgba(118,118,128,.12);border:0}
+html:has(#theme-light:checked) .tab-bar label{color:#515154}
+html:has(#theme-light:checked) .tab-bar label:hover{color:#000000}
+html:has(#theme-light:checked) #tab-academic:checked~.tab-bar label[for=tab-academic],
+html:has(#theme-light:checked) #tab-family:checked~.tab-bar label[for=tab-family],
+html:has(#theme-light:checked) #tab-stress:checked~.tab-bar label[for=tab-stress]{
+  background:#FFFFFF;color:#000000;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+html:has(#theme-light:checked) .path-bar label{
+  background:#FFFFFF;border-color:rgba(0,0,0,.10);color:#333336}
+html:has(#theme-light:checked) .path-bar label:hover{
+  color:#000000;border-color:rgba(0,0,0,.24)}
+html:has(#theme-light:checked) .path-bar label small{color:#6E6E73}
+html:has(#theme-light:checked) #path-pcm:checked~.path-bar label[for=path-pcm],
+html:has(#theme-light:checked) #path-bio:checked~.path-bar label[for=path-bio],
+html:has(#theme-light:checked) #path-diploma:checked~.path-bar label[for=path-diploma],
+html:has(#theme-light:checked) #path-hostel:checked~.path-bar label[for=path-hostel],
+html:has(#theme-light:checked) #path-day:checked~.path-bar label[for=path-day],
+html:has(#theme-light:checked) #path-weak:checked~.path-bar label[for=path-weak]{
+  background:#1D1D1F;color:#FFFFFF;border-color:#1D1D1F;box-shadow:none}
+html:has(#theme-light:checked) #path-pcm:checked~.path-bar label[for=path-pcm] small,
+html:has(#theme-light:checked) #path-bio:checked~.path-bar label[for=path-bio] small,
+html:has(#theme-light:checked) #path-diploma:checked~.path-bar label[for=path-diploma] small,
+html:has(#theme-light:checked) #path-hostel:checked~.path-bar label[for=path-hostel] small,
+html:has(#theme-light:checked) #path-day:checked~.path-bar label[for=path-day] small,
+html:has(#theme-light:checked) #path-weak:checked~.path-bar label[for=path-weak] small{
+  color:rgba(255,255,255,.75)}
+html:has(#theme-light:checked) #path-pcm:checked~.path-bar label[for=path-pcm] .p-icon,
+html:has(#theme-light:checked) #path-bio:checked~.path-bar label[for=path-bio] .p-icon,
+html:has(#theme-light:checked) #path-diploma:checked~.path-bar label[for=path-diploma] .p-icon,
+html:has(#theme-light:checked) #path-hostel:checked~.path-bar label[for=path-hostel] .p-icon,
+html:has(#theme-light:checked) #path-day:checked~.path-bar label[for=path-day] .p-icon,
+html:has(#theme-light:checked) #path-weak:checked~.path-bar label[for=path-weak] .p-icon{
+  background:rgba(255,255,255,.14);color:#FFFFFF;border-color:transparent}
+html:has(#theme-light:checked) .path-next{border-top-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .path-next a{
+  background:transparent;border-color:rgba(0,0,0,.20);color:#1D1D1F}
+html:has(#theme-light:checked) .path-next a:first-child{
+  background:#1D1D1F;color:#FFFFFF;border-color:#1D1D1F;box-shadow:none}
+html:has(#theme-light:checked) .path-next a:hover{
+  border-color:rgba(0,0,0,.45);color:#000000}
+html:has(#theme-light:checked) .path-next a:first-child:hover{
+  background:#333336;color:#FFFFFF}
+
+/* ---------- FAQ, expanders, diagrams ---------- */
+html:has(#theme-light:checked) details.faq[open]{border-color:rgba(0,0,0,.20)}
+html:has(#theme-light:checked) details.faq:target{
+  border-color:rgba(0,0,0,.40);box-shadow:0 0 0 3px rgba(0,0,0,.08)}
+html:has(#theme-light:checked) details.faq summary,
+html:has(#theme-light:checked) details.more>summary{color:#1D1D1F}
+html:has(#theme-light:checked) details.faq summary:hover,
+html:has(#theme-light:checked) details.more>summary:hover{color:#000000}
+html:has(#theme-light:checked) details.faq summary::after,
+html:has(#theme-light:checked) details.more>summary::after{
+  background:#E8E8ED;color:#1D1D1F;box-shadow:none}
+html:has(#theme-light:checked) details.more>summary small{color:#6E6E73}
+html:has(#theme-light:checked) .faq-body{color:#333336}
+html:has(#theme-light:checked) .d-node,
+html:has(#theme-light:checked) .section-white .d-node{
+  fill:#F5F5F7;stroke:rgba(0,0,0,.18)}
+html:has(#theme-light:checked) .d-node-accent{
+  fill:rgba(0,0,0,.06);stroke:#1D1D1F}
+html:has(#theme-light:checked) .d-title{fill:#1D1D1F}
+html:has(#theme-light:checked) .d-sub{fill:#6E6E73}
+html:has(#theme-light:checked) .d-num{fill:#1D1D1F}
+html:has(#theme-light:checked) .d-line{stroke:rgba(0,0,0,.18)}
+html:has(#theme-light:checked) .d-arrow{stroke:#515154}
+html:has(#theme-light:checked) .d-arrowhead{fill:#515154}
+html:has(#theme-light:checked) .d-track{
+  fill:rgba(0,0,0,.05);stroke:rgba(0,0,0,.14)}
+html:has(#theme-light:checked) .d-bar{fill:#1D1D1F}
+html:has(#theme-light:checked) .d-bar-warn{fill:#AEAEB2}
+html:has(#theme-light:checked) .d-marker{stroke:#1D1D1F}
+html:has(#theme-light:checked) .d-marker-label{fill:#1D1D1F}
+
+/* ---------- Support form ---------- */
+html:has(#theme-light:checked) .form-card>p{
+  color:#6E6E73;border-bottom-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .field label,
+html:has(#theme-light:checked) .field legend{color:#1D1D1F}
+html:has(#theme-light:checked) .field .hint{color:#6E6E73}
+html:has(#theme-light:checked) .field input[type=text],
+html:has(#theme-light:checked) .field select,
+html:has(#theme-light:checked) .field textarea{
+  background:#FFFFFF;color:#1D1D1F;border-color:rgba(0,0,0,.18)}
+html:has(#theme-light:checked) .field input[type=text]::placeholder,
+html:has(#theme-light:checked) .field textarea::placeholder{color:#6E6E73}
+html:has(#theme-light:checked) .field input:focus,
+html:has(#theme-light:checked) .field select:focus,
+html:has(#theme-light:checked) .field textarea:focus{
+  background:#FFFFFF;border-color:#1D1D1F;
+  box-shadow:0 0 0 3px rgba(0,0,0,.12)}
+html:has(#theme-light:checked) .radio-pills label{
+  background:transparent;border-color:rgba(0,0,0,.20);color:#333336}
+html:has(#theme-light:checked) .radio-pills label:hover{
+  border-color:rgba(0,0,0,.40)}
+html:has(#theme-light:checked) .radio-pills input{accent-color:#1D1D1F}
+html:has(#theme-light:checked) .radio-pills label:has(input:checked){
+  background:#1D1D1F;border-color:#1D1D1F;color:#FFFFFF;box-shadow:none}
+html:has(#theme-light:checked) .form-note{
+  border-top-color:rgba(0,0,0,.09);color:#6E6E73}
+html:has(#theme-light:checked) .form-note b{color:#333336}
+html:has(#theme-light:checked) .support-points li{border-top-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .support-points li:last-child{
+  border-bottom-color:rgba(0,0,0,.09)}
+html:has(#theme-light:checked) .support-points span{color:#6E6E73}
+
+/* ---------- Footer ---------- */
+html:has(#theme-light:checked) .site-footer{
+  background:#F5F5F7;border-top:1px solid rgba(0,0,0,.09);color:#6E6E73}
+html:has(#theme-light:checked) .site-footer h3{color:#1D1D1F}
+html:has(#theme-light:checked) .site-footer .brand-name{color:#1D1D1F}
+html:has(#theme-light:checked) .site-footer .brand-name span{color:#86868B}
+html:has(#theme-light:checked) .site-footer .brand-sub{color:#6E6E73}
+html:has(#theme-light:checked) .footer-links a{color:#333336}
+html:has(#theme-light:checked) .footer-links a:hover{color:#000000}
+html:has(#theme-light:checked) .footer-links .when{color:#6E6E73}
+html:has(#theme-light:checked) .footer-base{
+  border-top-color:rgba(0,0,0,.09);color:#6E6E73}
+html:has(#theme-light:checked) .footer-base a{color:#333336}
+html:has(#theme-light:checked) .about-feedback>div{
+  background:transparent;border-color:rgba(0,0,0,.10)}
+html:has(#theme-light:checked) .about-feedback .warn{color:#333336}
+
+/* ---------- Light mode on phones ---------- */
+@media (max-width:680px){
+  html:has(#theme-light:checked) .contents-links a{
+    background:#F5F5F7;border-color:rgba(0,0,0,.09)}
+  html:has(#theme-light:checked) .contents-links a b{color:#86868B}
+  html:has(#theme-light:checked) #contents-toggle{
+    background:rgba(0,0,0,.06);border-color:rgba(0,0,0,.12)}
+  html:has(#theme-light:checked) #contents-toggle::after{color:#1D1D1F}
+  html:has(#theme-light:checked) #contents-toggle:focus-visible{
+    outline-color:#1D1D1F}
+  html:has(#theme-light:checked) .reality td::before,
+  html:has(#theme-light:checked) .routine td::before{color:#6E6E73}
+  html:has(#theme-light:checked) .reality td.puc::before{color:#86868B}
+  html:has(#theme-light:checked) .intro-map-grid div+div{
+    border-top-color:rgba(0,0,0,.09)}
+}

@@ -69,3 +69,4 @@ heading visible.
 - Dynamic Island system: top floating island nav with section readout, expandable Contents island, bottom Help island and animated cover island badge, pure CSS.
 - Introduction: professional About Via Nova section after the hero explaining audience, problem, contents and five-minute use.
 - Opening quick-help buttons: Low attendance, Failed a test, Weak in coding, Hostel problems. Attendance zones use T as college threshold.
+- Theme mode: Dark/Light toggle in pure HTML/CSS, default Dark; choice resets on reload.
